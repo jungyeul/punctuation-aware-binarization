@@ -38,6 +38,17 @@ English/Unicode punctuation-inventory extension; German quote conventions are
 explicit in `binarization/targets.py`. Frequency-learned head-rule tables are
 excluded from these comparisons and from this repository.
 
+## Tree example
+
+![Original tree and punctuation-aware, native CoreNLP, and right-branching binary trees for The little boy likes red tomatoes.](docs/binary-trees.svg)
+
+The constructed example uses fixed illustrative heads (`boy`, `likes`, and
+`tomatoes`) for the punctuation-aware panel. The CoreNLP and right-branching
+panels have the same tree shape here; their reduction-direction annotations
+can still differ. Blue `@S` and `@NP` labels mark removable auxiliary nodes
+(serialized as `@BIN@S` and `@BIN@NP`). POS labels are omitted for readability.
+All three binary trees restore the same original n-ary tree.
+
 ## Input and output
 
 Use your licensed/aligned resources in an external directory. No dataset is
