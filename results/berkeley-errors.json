@@ -1,0 +1,1221 @@
+{
+  "toolkit_revision": "1a67d5c1555ab89fa2dc94090cda8402b329e67b",
+  "policy": "Dynamic-oracle audit normalization: punctuation retained; trim -, =, # category suffixes; omit TOP/ROOT/S1/VROOT; native unmodified greedy search; universal structural-operation categories.",
+  "timeout_seconds": 60,
+  "excluded_from_common_classification": {
+    "basque": [],
+    "ctb": [
+      219
+    ],
+    "french": [],
+    "german": [],
+    "hebrew": [
+      43,
+      153,
+      158,
+      164,
+      165,
+      167,
+      171,
+      173,
+      303
+    ],
+    "hungarian": [],
+    "korean": [],
+    "polish": [],
+    "ptb": [],
+    "swedish": []
+  },
+  "input_sha256": {
+    "basque/bert-head": {
+      "gold": "84e41fe8d0a5be39e3f7e4cdd5873106fd94874c083b87fafc0fe6713d0aeb0d",
+      "pred": "828bb11a55efc1ed9cc624339f8e2fe215cbddf6086ea729eb4c4850e2046d62"
+    },
+    "basque/right-branching": {
+      "gold": "84e41fe8d0a5be39e3f7e4cdd5873106fd94874c083b87fafc0fe6713d0aeb0d",
+      "pred": "c99558fad07ccf277a8da56276462eb576bffa33acdb068d437070fc9dec6771"
+    },
+    "ctb/bert-head": {
+      "gold": "20122d5af11846091a5c38225249010462ae2bf94b622e33f460552b9d01b76f",
+      "pred": "e9a7fe3466442382a40ca8eccdf678e688d8cb6b0c99541a7c5e52b045953f1d"
+    },
+    "ctb/corenlp-head": {
+      "gold": "20122d5af11846091a5c38225249010462ae2bf94b622e33f460552b9d01b76f",
+      "pred": "a693b74e9ffd162df7f8a55543e0888e78c6f839125ee469461bf2439030eb57"
+    },
+    "ctb/right-branching": {
+      "gold": "20122d5af11846091a5c38225249010462ae2bf94b622e33f460552b9d01b76f",
+      "pred": "808c3c0382cd60d51a4234126fcf06b4b10c5dca966a6ea44faff11f2e02b907"
+    },
+    "french/bert-head": {
+      "gold": "7660dda5cafa3e2fd639cd4c55daacbe7b93e9da4040cd3305ff5afed5b28958",
+      "pred": "b4f113a37c6ccae7429377cc5a7414f5c08d1922462a707d1339320b2090d5a6"
+    },
+    "french/right-branching": {
+      "gold": "7660dda5cafa3e2fd639cd4c55daacbe7b93e9da4040cd3305ff5afed5b28958",
+      "pred": "65a546c1db31a0cd7d263353fcee81497c604d7fc1a73f6a7649aaa329df6286"
+    },
+    "german/bert-head": {
+      "gold": "e60b2beffce6bd4ab7c48e34f7cc3c9daa6a33487ae3e9070f5b097694983c10",
+      "pred": "543f03c689749a9b838dc41683210768ad2bc413f038f4165e1e005bebb1317c"
+    },
+    "german/right-branching": {
+      "gold": "e60b2beffce6bd4ab7c48e34f7cc3c9daa6a33487ae3e9070f5b097694983c10",
+      "pred": "fc30defa70f579cb5661a1ae2e557da38a4e238843467565fce6899aebfee220"
+    },
+    "hebrew/bert-head": {
+      "gold": "f340ccca67af566e74730a8ecfb049be072ff656f3ca0f55ea16e2bb3434d220",
+      "pred": "926a9237cbba1edbbb8ef63e6618d78fc1b6846f728060231efa1ec49535aa2d"
+    },
+    "hebrew/right-branching": {
+      "gold": "f340ccca67af566e74730a8ecfb049be072ff656f3ca0f55ea16e2bb3434d220",
+      "pred": "336f75631dbb64a8e500bd141cf5347e8ee3308edf2841636ae4672702ad5faf"
+    },
+    "hungarian/bert-head": {
+      "gold": "9c1da21c45eb34829f749d9b76fd383c511c12ac9714a196567d84ff05b2bd55",
+      "pred": "f2f6aa8230daffaf3c24a0cd6c393efc781d8a2af3ad5a7b009312f92b0b365a"
+    },
+    "hungarian/right-branching": {
+      "gold": "9c1da21c45eb34829f749d9b76fd383c511c12ac9714a196567d84ff05b2bd55",
+      "pred": "a1b6bc3bf21f6f5681edb6c589cbecb6ec2b3e36ae6ae8d3eb60095641fcef11"
+    },
+    "korean/bert-head": {
+      "gold": "6f1e6620d42b11848fa2255c72dc0cc134c5477900c1f7f8a158f9a8432178a6",
+      "pred": "b49896defa1505dc82212dd8b53e285c7cafc4543fa0a36f5121a905ae140f01"
+    },
+    "korean/right-branching": {
+      "gold": "6f1e6620d42b11848fa2255c72dc0cc134c5477900c1f7f8a158f9a8432178a6",
+      "pred": "868a30d706fd86d3c2bf999376b2e5cee5892469cd8e3ffc81499649f468f4ec"
+    },
+    "polish/bert-head": {
+      "gold": "fc584c19708b063e2d95ee40fbb2277ec060e87676e11c8a2753bc6b7b54bfc7",
+      "pred": "99a676474be15a660ee20a2e7f2b3f19eb659758e10b3e98005e56e193c633b5"
+    },
+    "polish/right-branching": {
+      "gold": "fc584c19708b063e2d95ee40fbb2277ec060e87676e11c8a2753bc6b7b54bfc7",
+      "pred": "433ca54de1ab0bd9390f71be70c7f50d409fa2cb213e483eec5f0327ad5366de"
+    },
+    "ptb/bert-head": {
+      "gold": "72e62677e20e9d70f035282bc6192ad88f712c94a90b579e6d0a164af562a35b",
+      "pred": "295753dc825ac32d9fd0b408b148f9fe95f4a85c9cfff58bb809d51c80e895a5"
+    },
+    "ptb/corenlp-head": {
+      "gold": "72e62677e20e9d70f035282bc6192ad88f712c94a90b579e6d0a164af562a35b",
+      "pred": "7365b1fd281c6f0d74465cb463a5bc7c36625491ae230df3f76f4fb9fb0333d2"
+    },
+    "ptb/right-branching": {
+      "gold": "72e62677e20e9d70f035282bc6192ad88f712c94a90b579e6d0a164af562a35b",
+      "pred": "6169d3aedb5de2522659e94f6479d247f4e62181d644727fb76eb16b19bef904"
+    },
+    "swedish/bert-head": {
+      "gold": "979b40a785403e268d920af296fdd95f437d12de85e8fe19e3e9aebab26c46fb",
+      "pred": "81e518d16438213e0ded42a1dba926d155e25fd29233907926e1f52ebcecccb6"
+    },
+    "swedish/right-branching": {
+      "gold": "979b40a785403e268d920af296fdd95f437d12de85e8fe19e3e9aebab26c46fb",
+      "pred": "ef55381ab614c0a005ca898ed6a01d3c275484d20232fd541157ab9c19709687"
+    }
+  },
+  "results": [
+    {
+      "corpus": "basque",
+      "method": "bert-head",
+      "full_sentences": 946,
+      "full_gold": 13812,
+      "full_errors": 2763,
+      "common_sentences": 946,
+      "common_gold": 13812,
+      "common_errors": 2763,
+      "remaining_errors": 0,
+      "categories": {
+        "Different label": {
+          "events": 275,
+          "bracket_errors": 550
+        },
+        "Missing unary constituent": {
+          "events": 113,
+          "bracket_errors": 113
+        },
+        "Extra unary constituent": {
+          "events": 103,
+          "bracket_errors": 103
+        },
+        "Reattachment": {
+          "events": 501,
+          "bracket_errors": 1359
+        },
+        "Extra single-word phrase": {
+          "events": 173,
+          "bracket_errors": 173
+        },
+        "Missing branching constituent": {
+          "events": 151,
+          "bracket_errors": 151
+        },
+        "Extra branching constituent": {
+          "events": 223,
+          "bracket_errors": 223
+        },
+        "Missing single-word phrase": {
+          "events": 91,
+          "bracket_errors": 91
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "basque",
+      "method": "right-branching",
+      "full_sentences": 946,
+      "full_gold": 13812,
+      "full_errors": 2588,
+      "common_sentences": 946,
+      "common_gold": 13812,
+      "common_errors": 2588,
+      "remaining_errors": 0,
+      "categories": {
+        "Different label": {
+          "events": 246,
+          "bracket_errors": 492
+        },
+        "Missing unary constituent": {
+          "events": 120,
+          "bracket_errors": 120
+        },
+        "Extra unary constituent": {
+          "events": 72,
+          "bracket_errors": 72
+        },
+        "Missing branching constituent": {
+          "events": 176,
+          "bracket_errors": 176
+        },
+        "Reattachment": {
+          "events": 505,
+          "bracket_errors": 1296
+        },
+        "Missing single-word phrase": {
+          "events": 76,
+          "bracket_errors": 76
+        },
+        "Extra branching constituent": {
+          "events": 193,
+          "bracket_errors": 193
+        },
+        "Extra single-word phrase": {
+          "events": 163,
+          "bracket_errors": 163
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "ctb",
+      "method": "bert-head",
+      "full_sentences": 348,
+      "full_gold": 8720,
+      "full_errors": 1852,
+      "common_sentences": 347,
+      "common_gold": 8546,
+      "common_errors": 1732,
+      "remaining_errors": 120,
+      "categories": {
+        "Reattachment": {
+          "events": 279,
+          "bracket_errors": 859
+        },
+        "Missing single-word phrase": {
+          "events": 167,
+          "bracket_errors": 167
+        },
+        "Missing branching constituent": {
+          "events": 147,
+          "bracket_errors": 147
+        },
+        "Missing unary constituent": {
+          "events": 79,
+          "bracket_errors": 79
+        },
+        "Extra branching constituent": {
+          "events": 131,
+          "bracket_errors": 131
+        },
+        "Extra single-word phrase": {
+          "events": 80,
+          "bracket_errors": 80
+        },
+        "Different label": {
+          "events": 102,
+          "bracket_errors": 204
+        },
+        "Extra unary constituent": {
+          "events": 65,
+          "bracket_errors": 65
+        }
+      },
+      "failed_sentences": [
+        {
+          "id": 219,
+          "failure": "SearchTimeout: 60-second native-search budget",
+          "errors": 120
+        }
+      ]
+    },
+    {
+      "corpus": "ctb",
+      "method": "corenlp-head",
+      "full_sentences": 348,
+      "full_gold": 8720,
+      "full_errors": 1643,
+      "common_sentences": 347,
+      "common_gold": 8546,
+      "common_errors": 1577,
+      "remaining_errors": 66,
+      "categories": {
+        "Reattachment": {
+          "events": 249,
+          "bracket_errors": 739
+        },
+        "Missing single-word phrase": {
+          "events": 169,
+          "bracket_errors": 169
+        },
+        "Different label": {
+          "events": 93,
+          "bracket_errors": 186
+        },
+        "Missing unary constituent": {
+          "events": 78,
+          "bracket_errors": 78
+        },
+        "Extra branching constituent": {
+          "events": 123,
+          "bracket_errors": 123
+        },
+        "Missing branching constituent": {
+          "events": 145,
+          "bracket_errors": 145
+        },
+        "Extra single-word phrase": {
+          "events": 82,
+          "bracket_errors": 82
+        },
+        "Extra unary constituent": {
+          "events": 55,
+          "bracket_errors": 55
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "ctb",
+      "method": "right-branching",
+      "full_sentences": 348,
+      "full_gold": 8720,
+      "full_errors": 1772,
+      "common_sentences": 347,
+      "common_gold": 8546,
+      "common_errors": 1699,
+      "remaining_errors": 73,
+      "categories": {
+        "Reattachment": {
+          "events": 252,
+          "bracket_errors": 780
+        },
+        "Missing single-word phrase": {
+          "events": 184,
+          "bracket_errors": 184
+        },
+        "Missing branching constituent": {
+          "events": 176,
+          "bracket_errors": 176
+        },
+        "Missing unary constituent": {
+          "events": 78,
+          "bracket_errors": 78
+        },
+        "Extra branching constituent": {
+          "events": 149,
+          "bracket_errors": 149
+        },
+        "Extra unary constituent": {
+          "events": 62,
+          "bracket_errors": 62
+        },
+        "Different label": {
+          "events": 96,
+          "bracket_errors": 192
+        },
+        "Extra single-word phrase": {
+          "events": 78,
+          "bracket_errors": 78
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "french",
+      "method": "bert-head",
+      "full_sentences": 2541,
+      "full_gold": 50590,
+      "full_errors": 13174,
+      "common_sentences": 2541,
+      "common_gold": 50590,
+      "common_errors": 13174,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 2649,
+          "bracket_errors": 8135
+        },
+        "Different label": {
+          "events": 550,
+          "bracket_errors": 1100
+        },
+        "Extra single-word phrase": {
+          "events": 541,
+          "bracket_errors": 541
+        },
+        "Missing branching constituent": {
+          "events": 1205,
+          "bracket_errors": 1205
+        },
+        "Missing single-word phrase": {
+          "events": 502,
+          "bracket_errors": 502
+        },
+        "Extra branching constituent": {
+          "events": 1414,
+          "bracket_errors": 1414
+        },
+        "Missing unary constituent": {
+          "events": 183,
+          "bracket_errors": 183
+        },
+        "Extra unary constituent": {
+          "events": 94,
+          "bracket_errors": 94
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "french",
+      "method": "right-branching",
+      "full_sentences": 2541,
+      "full_gold": 50590,
+      "full_errors": 13051,
+      "common_sentences": 2541,
+      "common_gold": 50590,
+      "common_errors": 13051,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 2405,
+          "bracket_errors": 7458
+        },
+        "Different label": {
+          "events": 583,
+          "bracket_errors": 1166
+        },
+        "Missing branching constituent": {
+          "events": 1589,
+          "bracket_errors": 1589
+        },
+        "Extra single-word phrase": {
+          "events": 561,
+          "bracket_errors": 561
+        },
+        "Extra branching constituent": {
+          "events": 1439,
+          "bracket_errors": 1439
+        },
+        "Missing single-word phrase": {
+          "events": 565,
+          "bracket_errors": 565
+        },
+        "Missing unary constituent": {
+          "events": 179,
+          "bracket_errors": 179
+        },
+        "Extra unary constituent": {
+          "events": 94,
+          "bracket_errors": 94
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "german",
+      "method": "bert-head",
+      "full_sentences": 5000,
+      "full_gold": 38597,
+      "full_errors": 8579,
+      "common_sentences": 5000,
+      "common_gold": 38597,
+      "common_errors": 8579,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 1313,
+          "bracket_errors": 3198
+        },
+        "Extra branching constituent": {
+          "events": 977,
+          "bracket_errors": 977
+        },
+        "Different label": {
+          "events": 538,
+          "bracket_errors": 1076
+        },
+        "Missing unary constituent": {
+          "events": 1148,
+          "bracket_errors": 1148
+        },
+        "Missing branching constituent": {
+          "events": 1130,
+          "bracket_errors": 1130
+        },
+        "Missing single-word phrase": {
+          "events": 337,
+          "bracket_errors": 337
+        },
+        "Extra unary constituent": {
+          "events": 589,
+          "bracket_errors": 589
+        },
+        "Extra single-word phrase": {
+          "events": 124,
+          "bracket_errors": 124
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "german",
+      "method": "right-branching",
+      "full_sentences": 5000,
+      "full_gold": 38597,
+      "full_errors": 7976,
+      "common_sentences": 5000,
+      "common_gold": 38597,
+      "common_errors": 7976,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 1280,
+          "bracket_errors": 3064
+        },
+        "Different label": {
+          "events": 451,
+          "bracket_errors": 902
+        },
+        "Missing branching constituent": {
+          "events": 1164,
+          "bracket_errors": 1164
+        },
+        "Extra unary constituent": {
+          "events": 622,
+          "bracket_errors": 622
+        },
+        "Extra branching constituent": {
+          "events": 779,
+          "bracket_errors": 779
+        },
+        "Missing unary constituent": {
+          "events": 977,
+          "bracket_errors": 977
+        },
+        "Missing single-word phrase": {
+          "events": 319,
+          "bracket_errors": 319
+        },
+        "Extra single-word phrase": {
+          "events": 149,
+          "bracket_errors": 149
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "hebrew",
+      "method": "bert-head",
+      "full_sentences": 716,
+      "full_gold": 34050,
+      "full_errors": 4966,
+      "common_sentences": 707,
+      "common_gold": 33254,
+      "common_errors": 4599,
+      "remaining_errors": 367,
+      "categories": {
+        "Different label": {
+          "events": 662,
+          "bracket_errors": 1324
+        },
+        "Missing branching constituent": {
+          "events": 357,
+          "bracket_errors": 357
+        },
+        "Extra single-word phrase": {
+          "events": 96,
+          "bracket_errors": 96
+        },
+        "Reattachment": {
+          "events": 550,
+          "bracket_errors": 1853
+        },
+        "Extra unary constituent": {
+          "events": 237,
+          "bracket_errors": 237
+        },
+        "Extra branching constituent": {
+          "events": 461,
+          "bracket_errors": 461
+        },
+        "Missing unary constituent": {
+          "events": 268,
+          "bracket_errors": 268
+        },
+        "Missing single-word phrase": {
+          "events": 3,
+          "bracket_errors": 3
+        }
+      },
+      "failed_sentences": [
+        {
+          "id": 43,
+          "failure": "IndexError: list index out of range",
+          "errors": 13
+        },
+        {
+          "id": 153,
+          "failure": "IndexError: list index out of range",
+          "errors": 29
+        },
+        {
+          "id": 158,
+          "failure": "IndexError: list index out of range",
+          "errors": 39
+        },
+        {
+          "id": 164,
+          "failure": "IndexError: list index out of range",
+          "errors": 20
+        },
+        {
+          "id": 165,
+          "failure": "IndexError: list index out of range",
+          "errors": 65
+        },
+        {
+          "id": 167,
+          "failure": "IndexError: list index out of range",
+          "errors": 28
+        },
+        {
+          "id": 171,
+          "failure": "IndexError: list index out of range",
+          "errors": 35
+        },
+        {
+          "id": 173,
+          "failure": "IndexError: list index out of range",
+          "errors": 106
+        },
+        {
+          "id": 303,
+          "failure": "IndexError: list index out of range",
+          "errors": 32
+        }
+      ]
+    },
+    {
+      "corpus": "hebrew",
+      "method": "right-branching",
+      "full_sentences": 716,
+      "full_gold": 34050,
+      "full_errors": 4736,
+      "common_sentences": 707,
+      "common_gold": 33254,
+      "common_errors": 4457,
+      "remaining_errors": 279,
+      "categories": {
+        "Reattachment": {
+          "events": 498,
+          "bracket_errors": 1714
+        },
+        "Different label": {
+          "events": 645,
+          "bracket_errors": 1290
+        },
+        "Extra single-word phrase": {
+          "events": 90,
+          "bracket_errors": 90
+        },
+        "Extra branching constituent": {
+          "events": 486,
+          "bracket_errors": 486
+        },
+        "Missing branching constituent": {
+          "events": 393,
+          "bracket_errors": 393
+        },
+        "Missing unary constituent": {
+          "events": 257,
+          "bracket_errors": 257
+        },
+        "Extra unary constituent": {
+          "events": 221,
+          "bracket_errors": 221
+        },
+        "Missing single-word phrase": {
+          "events": 6,
+          "bracket_errors": 6
+        }
+      },
+      "failed_sentences": [
+        {
+          "id": 43,
+          "failure": "IndexError: list index out of range",
+          "errors": 12
+        },
+        {
+          "id": 153,
+          "failure": "IndexError: list index out of range",
+          "errors": 19
+        },
+        {
+          "id": 158,
+          "failure": "IndexError: list index out of range",
+          "errors": 27
+        },
+        {
+          "id": 164,
+          "failure": "IndexError: list index out of range",
+          "errors": 11
+        },
+        {
+          "id": 165,
+          "failure": "IndexError: list index out of range",
+          "errors": 37
+        },
+        {
+          "id": 173,
+          "failure": "IndexError: list index out of range",
+          "errors": 104
+        },
+        {
+          "id": 303,
+          "failure": "IndexError: list index out of range",
+          "errors": 27
+        }
+      ]
+    },
+    {
+      "corpus": "hungarian",
+      "method": "bert-head",
+      "full_sentences": 1009,
+      "full_gold": 18942,
+      "full_errors": 2170,
+      "common_sentences": 1009,
+      "common_gold": 18942,
+      "common_errors": 2170,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 441,
+          "bracket_errors": 1154
+        },
+        "Extra branching constituent": {
+          "events": 211,
+          "bracket_errors": 211
+        },
+        "Missing branching constituent": {
+          "events": 243,
+          "bracket_errors": 243
+        },
+        "Different label": {
+          "events": 187,
+          "bracket_errors": 374
+        },
+        "Missing single-word phrase": {
+          "events": 52,
+          "bracket_errors": 52
+        },
+        "Extra unary constituent": {
+          "events": 17,
+          "bracket_errors": 17
+        },
+        "Extra single-word phrase": {
+          "events": 66,
+          "bracket_errors": 66
+        },
+        "Missing unary constituent": {
+          "events": 53,
+          "bracket_errors": 53
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "hungarian",
+      "method": "right-branching",
+      "full_sentences": 1009,
+      "full_gold": 18942,
+      "full_errors": 2123,
+      "common_sentences": 1009,
+      "common_gold": 18942,
+      "common_errors": 2123,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 408,
+          "bracket_errors": 1097
+        },
+        "Missing branching constituent": {
+          "events": 213,
+          "bracket_errors": 213
+        },
+        "Extra branching constituent": {
+          "events": 210,
+          "bracket_errors": 210
+        },
+        "Different label": {
+          "events": 196,
+          "bracket_errors": 392
+        },
+        "Extra unary constituent": {
+          "events": 26,
+          "bracket_errors": 26
+        },
+        "Missing single-word phrase": {
+          "events": 57,
+          "bracket_errors": 57
+        },
+        "Extra single-word phrase": {
+          "events": 76,
+          "bracket_errors": 76
+        },
+        "Missing unary constituent": {
+          "events": 52,
+          "bracket_errors": 52
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "korean",
+      "method": "bert-head",
+      "full_sentences": 2287,
+      "full_gold": 35692,
+      "full_errors": 8295,
+      "common_sentences": 2287,
+      "common_gold": 35692,
+      "common_errors": 8295,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 1651,
+          "bracket_errors": 5452
+        },
+        "Different label": {
+          "events": 632,
+          "bracket_errors": 1264
+        },
+        "Missing single-word phrase": {
+          "events": 184,
+          "bracket_errors": 184
+        },
+        "Missing branching constituent": {
+          "events": 564,
+          "bracket_errors": 564
+        },
+        "Extra unary constituent": {
+          "events": 18,
+          "bracket_errors": 18
+        },
+        "Extra single-word phrase": {
+          "events": 286,
+          "bracket_errors": 286
+        },
+        "Extra branching constituent": {
+          "events": 525,
+          "bracket_errors": 525
+        },
+        "Missing unary constituent": {
+          "events": 2,
+          "bracket_errors": 2
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "korean",
+      "method": "right-branching",
+      "full_sentences": 2287,
+      "full_gold": 35692,
+      "full_errors": 8147,
+      "common_sentences": 2287,
+      "common_gold": 35692,
+      "common_errors": 8147,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 1656,
+          "bracket_errors": 5527
+        },
+        "Different label": {
+          "events": 565,
+          "bracket_errors": 1130
+        },
+        "Extra branching constituent": {
+          "events": 493,
+          "bracket_errors": 493
+        },
+        "Missing branching constituent": {
+          "events": 519,
+          "bracket_errors": 519
+        },
+        "Extra single-word phrase": {
+          "events": 239,
+          "bracket_errors": 239
+        },
+        "Missing single-word phrase": {
+          "events": 211,
+          "bracket_errors": 211
+        },
+        "Extra unary constituent": {
+          "events": 26,
+          "bracket_errors": 26
+        },
+        "Missing unary constituent": {
+          "events": 2,
+          "bracket_errors": 2
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "polish",
+      "method": "bert-head",
+      "full_sentences": 822,
+      "full_gold": 22125,
+      "full_errors": 1891,
+      "common_sentences": 822,
+      "common_gold": 22125,
+      "common_errors": 1891,
+      "remaining_errors": 0,
+      "categories": {
+        "Missing unary constituent": {
+          "events": 188,
+          "bracket_errors": 188
+        },
+        "Extra unary constituent": {
+          "events": 147,
+          "bracket_errors": 147
+        },
+        "Extra branching constituent": {
+          "events": 76,
+          "bracket_errors": 76
+        },
+        "Different label": {
+          "events": 284,
+          "bracket_errors": 568
+        },
+        "Extra single-word phrase": {
+          "events": 40,
+          "bracket_errors": 40
+        },
+        "Reattachment": {
+          "events": 225,
+          "bracket_errors": 809
+        },
+        "Missing single-word phrase": {
+          "events": 4,
+          "bracket_errors": 4
+        },
+        "Missing branching constituent": {
+          "events": 59,
+          "bracket_errors": 59
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "polish",
+      "method": "right-branching",
+      "full_sentences": 822,
+      "full_gold": 22125,
+      "full_errors": 1860,
+      "common_sentences": 822,
+      "common_gold": 22125,
+      "common_errors": 1860,
+      "remaining_errors": 0,
+      "categories": {
+        "Missing unary constituent": {
+          "events": 184,
+          "bracket_errors": 184
+        },
+        "Extra unary constituent": {
+          "events": 173,
+          "bracket_errors": 173
+        },
+        "Extra branching constituent": {
+          "events": 79,
+          "bracket_errors": 79
+        },
+        "Different label": {
+          "events": 254,
+          "bracket_errors": 508
+        },
+        "Extra single-word phrase": {
+          "events": 15,
+          "bracket_errors": 15
+        },
+        "Reattachment": {
+          "events": 236,
+          "bracket_errors": 845
+        },
+        "Missing single-word phrase": {
+          "events": 7,
+          "bracket_errors": 7
+        },
+        "Missing branching constituent": {
+          "events": 49,
+          "bracket_errors": 49
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "ptb",
+      "method": "bert-head",
+      "full_sentences": 2416,
+      "full_gold": 44276,
+      "full_errors": 5486,
+      "common_sentences": 2416,
+      "common_gold": 44276,
+      "common_errors": 5486,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 915,
+          "bracket_errors": 3283
+        },
+        "Extra single-word phrase": {
+          "events": 117,
+          "bracket_errors": 117
+        },
+        "Missing unary constituent": {
+          "events": 194,
+          "bracket_errors": 194
+        },
+        "Different label": {
+          "events": 339,
+          "bracket_errors": 678
+        },
+        "Missing branching constituent": {
+          "events": 549,
+          "bracket_errors": 549
+        },
+        "Missing single-word phrase": {
+          "events": 131,
+          "bracket_errors": 131
+        },
+        "Extra branching constituent": {
+          "events": 477,
+          "bracket_errors": 477
+        },
+        "Extra unary constituent": {
+          "events": 57,
+          "bracket_errors": 57
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "ptb",
+      "method": "corenlp-head",
+      "full_sentences": 2416,
+      "full_gold": 44276,
+      "full_errors": 5401,
+      "common_sentences": 2416,
+      "common_gold": 44276,
+      "common_errors": 5401,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 885,
+          "bracket_errors": 3224
+        },
+        "Extra single-word phrase": {
+          "events": 120,
+          "bracket_errors": 120
+        },
+        "Missing unary constituent": {
+          "events": 184,
+          "bracket_errors": 184
+        },
+        "Extra branching constituent": {
+          "events": 496,
+          "bracket_errors": 496
+        },
+        "Different label": {
+          "events": 331,
+          "bracket_errors": 662
+        },
+        "Missing branching constituent": {
+          "events": 512,
+          "bracket_errors": 512
+        },
+        "Missing single-word phrase": {
+          "events": 146,
+          "bracket_errors": 146
+        },
+        "Extra unary constituent": {
+          "events": 57,
+          "bracket_errors": 57
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "ptb",
+      "method": "right-branching",
+      "full_sentences": 2416,
+      "full_gold": 44276,
+      "full_errors": 5416,
+      "common_sentences": 2416,
+      "common_gold": 44276,
+      "common_errors": 5416,
+      "remaining_errors": 0,
+      "categories": {
+        "Extra single-word phrase": {
+          "events": 135,
+          "bracket_errors": 135
+        },
+        "Missing branching constituent": {
+          "events": 519,
+          "bracket_errors": 519
+        },
+        "Extra branching constituent": {
+          "events": 536,
+          "bracket_errors": 536
+        },
+        "Reattachment": {
+          "events": 873,
+          "bracket_errors": 3171
+        },
+        "Missing single-word phrase": {
+          "events": 138,
+          "bracket_errors": 138
+        },
+        "Different label": {
+          "events": 338,
+          "bracket_errors": 676
+        },
+        "Missing unary constituent": {
+          "events": 132,
+          "bracket_errors": 132
+        },
+        "Extra unary constituent": {
+          "events": 109,
+          "bracket_errors": 109
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "swedish",
+      "method": "bert-head",
+      "full_sentences": 666,
+      "full_gold": 8692,
+      "full_errors": 2152,
+      "common_sentences": 666,
+      "common_gold": 8692,
+      "common_errors": 2152,
+      "remaining_errors": 0,
+      "categories": {
+        "Reattachment": {
+          "events": 374,
+          "bracket_errors": 1119
+        },
+        "Different label": {
+          "events": 172,
+          "bracket_errors": 344
+        },
+        "Extra branching constituent": {
+          "events": 261,
+          "bracket_errors": 261
+        },
+        "Missing branching constituent": {
+          "events": 178,
+          "bracket_errors": 178
+        },
+        "Extra single-word phrase": {
+          "events": 66,
+          "bracket_errors": 66
+        },
+        "Missing single-word phrase": {
+          "events": 71,
+          "bracket_errors": 71
+        },
+        "Missing unary constituent": {
+          "events": 55,
+          "bracket_errors": 55
+        },
+        "Extra unary constituent": {
+          "events": 58,
+          "bracket_errors": 58
+        }
+      },
+      "failed_sentences": []
+    },
+    {
+      "corpus": "swedish",
+      "method": "right-branching",
+      "full_sentences": 666,
+      "full_gold": 8692,
+      "full_errors": 2043,
+      "common_sentences": 666,
+      "common_gold": 8692,
+      "common_errors": 2043,
+      "remaining_errors": 0,
+      "categories": {
+        "Extra single-word phrase": {
+          "events": 82,
+          "bracket_errors": 82
+        },
+        "Reattachment": {
+          "events": 388,
+          "bracket_errors": 1122
+        },
+        "Missing unary constituent": {
+          "events": 54,
+          "bracket_errors": 54
+        },
+        "Missing branching constituent": {
+          "events": 211,
+          "bracket_errors": 211
+        },
+        "Extra branching constituent": {
+          "events": 181,
+          "bracket_errors": 181
+        },
+        "Different label": {
+          "events": 140,
+          "bracket_errors": 280
+        },
+        "Missing single-word phrase": {
+          "events": 74,
+          "bracket_errors": 74
+        },
+        "Extra unary constituent": {
+          "events": 39,
+          "bracket_errors": 39
+        }
+      },
+      "failed_sentences": []
+    }
+  ]
+}

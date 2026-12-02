@@ -1,0 +1,44 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Punctuation-bearing} & \multicolumn{2}{c}{Punctuation-free} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Corpus & Targets & Gold & $F_1$ & Gold & $F_1$ \\
+\midrule
+PTB & Punct-aware & 8,029 & 89.40 & 36,247 & 94.77 \\
+PTB & CoreNLP & 8,029 & 89.49 & 36,247 & 94.87 \\
+PTB & Right-branching & 8,029 & 89.68 & 36,247 & 94.80 \\
+\addlinespace[2pt]
+CTB & Punct-aware & 1,337 & 85.69 & 7,383 & 89.95 \\
+CTB & CoreNLP & 1,337 & 87.68 & 7,383 & 91.00 \\
+CTB & Right-branching & 1,337 & 86.11 & 7,383 & 90.40 \\
+\addlinespace[2pt]
+Basque & Punct-aware & 4,110 & 89.84 & 9,702 & 90.13 \\
+Basque & Right-branching & 4,110 & 90.14 & 9,702 & 90.85 \\
+\addlinespace[2pt]
+French & Punct-aware & 11,448 & 80.36 & 39,142 & 88.90 \\
+French & Right-branching & 11,448 & 80.58 & 39,142 & 88.91 \\
+\addlinespace[2pt]
+German & Punct-aware & 4,550 & 99.71 & 38,611 & 88.72 \\
+German & Right-branching & 4,550 & 99.86 & 38,611 & 89.51 \\
+\addlinespace[2pt]
+Hebrew & Punct-aware & 4,942 & 87.32 & 29,108 & 93.63 \\
+Hebrew & Right-branching & 4,942 & 89.07 & 29,108 & 93.73 \\
+\addlinespace[2pt]
+Hungarian & Punct-aware & 3,158 & 91.52 & 16,793 & 95.11 \\
+Hungarian & Right-branching & 3,158 & 92.22 & 16,793 & 95.13 \\
+\addlinespace[2pt]
+Korean & Punct-aware & 10,309 & 90.52 & 25,383 & 87.56 \\
+Korean & Right-branching & 10,309 & 90.46 & 25,383 & 87.85 \\
+\addlinespace[2pt]
+Polish & Punct-aware & 3,215 & 94.80 & 18,910 & 95.88 \\
+Polish & Right-branching & 3,215 & 95.42 & 18,910 & 95.86 \\
+\addlinespace[2pt]
+Swedish & Punct-aware & 1,223 & 77.65 & 7,469 & 89.28 \\
+Swedish & Right-branching & 1,223 & 79.95 & 7,469 & 89.51 \\
+\bottomrule
+\end{tabular}
+\caption{Disjoint test-set jp-evalb error slices with gold constituent support. All entries are corpus micro $F_1$ percentages; supports are bracket counts, not sentence or punctuation-token counts. A span containing multiple punctuation marks is counted once. Root conventions remain those of native jp-evalb.}
+\label{tab:punctuation-slices}
+\end{table*}

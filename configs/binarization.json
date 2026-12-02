@@ -1,0 +1,54 @@
+{
+  "methods": {
+    "bert_head": "Zeyao punctuation-aware headed binarization; collapse_unary_chains=False",
+    "corenlp_head": "Native CoreNLP syntactic head finder plus native TreeBinarizer inside factoring; no Zeyao pass",
+    "right_branching": "NLTK factor=right; no head or punctuation processing"
+  },
+  "spmrl_languages": [
+    "basque",
+    "french",
+    "german",
+    "hebrew",
+    "hungarian",
+    "korean",
+    "polish",
+    "swedish"
+  ],
+  "corenlp": {
+    "version": "4.6.0",
+    "PTB_head_finder": "CollinsHeadFinder",
+    "CTB_head_finder": "ChineseHeadFinder",
+    "binarizer": "edu.stanford.nlp.parser.lexparser.TreeBinarizer",
+    "insideFactor": true,
+    "markovFactor": false,
+    "markovOrder": 0,
+    "useWrappingLabels": false,
+    "unaryAtTop": false,
+    "selectiveSplitThreshold": 0.0,
+    "markFinalStates": false,
+    "simpleLabels": true,
+    "noRebinarization": true,
+    "jar_sha256": "277e42b16199e22e023d6b53335b2d633cecb740e0ebc9bedb9d36baf6db5431"
+  },
+  "right_branching": {
+    "library": "nltk",
+    "version": "3.9.2",
+    "factor": "right",
+    "horzMarkov": null,
+    "vertMarkov": 0,
+    "heads_required": false,
+    "punctuation_grouping": false
+  },
+  "bert_head": {
+    "backbone": "bert-base-uncased",
+    "seed": 1111,
+    "epochs": 10,
+    "batch_size": 16,
+    "lr": 2e-05,
+    "maximum_length": 64,
+    "supervision": "unique dependency exit per original constituent",
+    "features": "original parent category and ordered child categories",
+    "unary_collapse": false
+  },
+  "invariant": "Every terminal, original category, unary node and split member is retained; exact debinarization is required"
+}

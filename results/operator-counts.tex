@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Corpus & Targets & Shift & Left & Right & Unary & Finish & Total & $H(D\mid X)$\\
+\midrule
+PTB & Punct-aware & 950,028 & 376,721 & 533,475 & 185,900 & 39,832 & 2,085,956 & 0.814 \\
+PTB & CoreNLP & 950,028 & 521,701 & 388,495 & 185,900 & 39,832 & 2,085,956 & 0.582 \\
+PTB & Right-branching & 950,028 & 0 & 910,196 & 185,900 & 39,832 & 2,085,956 & 0.000 \\
+CTB & Punct-aware & 479,210 & 167,210 & 294,458 & 248,557 & 17,542 & 1,206,977 & 0.708 \\
+CTB & CoreNLP & 479,210 & 152,630 & 309,038 & 248,557 & 17,542 & 1,206,977 & 0.565 \\
+CTB & Right-branching & 479,210 & 0 & 461,668 & 248,557 & 17,542 & 1,206,977 & 0.000 \\
+\bottomrule
+\end{tabular}
+\caption{Training static-oracle operator counts. Left and Right are binary reductions; Unary is unary reduction. $H(D\mid X)$ is empirical direction entropy in bits conditioned on the binary category, including auxiliary categories. All methods within a corpus have identical sentence-level sequence lengths, not only identical aggregate totals.}
+\label{tab:operator-counts}
+\end{table*}
