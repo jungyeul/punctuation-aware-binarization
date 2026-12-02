@@ -1,0 +1,43 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l *{8}{cc}@{}}
+\toprule
+& \multicolumn{2}{c}{Basque}
+& \multicolumn{2}{c}{French}
+& \multicolumn{2}{c}{German}
+& \multicolumn{2}{c}{Hebrew}
+& \multicolumn{2}{c}{Hungarian}
+& \multicolumn{2}{c}{Korean}
+& \multicolumn{2}{c}{Polish}
+& \multicolumn{2}{c}{Swedish} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+\cmidrule(lr){10-11}\cmidrule(lr){12-13}
+\cmidrule(lr){14-15}\cmidrule(lr){16-17}
+& \textsc{Eb} & \textsc{jp-eb}
+& \textsc{Eb} & \textsc{jp-eb}
+& \textsc{Eb} & \textsc{jp-eb}
+& \textsc{Eb} & \textsc{jp-eb}
+& \textsc{Eb} & \textsc{jp-eb}
+& \textsc{Eb} & \textsc{jp-eb}
+& \textsc{Eb} & \textsc{jp-eb}
+& \textsc{Eb} & \textsc{jp-eb} \\
+\midrule
+Punct-aware binary & 90.48 & 90.04 & 88.56 & 86.98 & 88.72 & 89.90 & 92.45 & 92.72 & 94.42 & 94.55 & 88.45 & 88.42 & 95.68 & 95.73 & 88.48 & 87.65 \\
+Right-branching & 90.97 & 90.64 & 88.59 & 87.04 & 89.51 & 90.62 & 92.74 & 93.06 & 94.52 & 94.67 & 88.63 & 88.61 & 95.70 & 95.80 & 89.23 & 88.18 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Labeled constituency test $F_1$ (\%) on SPMRL using the full
+training sets, evaluated with \texttt{EVALB\_SPMRL} (\textsc{Eb})
+with language-specific punctuation-exclusion parameters, and native
+\texttt{jp-evalb} (\textsc{jp-eb}).
+All models use shared predicted POS inputs, seed 1111, and 10 training epochs.
+Predictions are debinarized before evaluation. EVALB excludes punctuation
+using reference POS tags only in scoring exports; its SPMRL fork has standard
+terminal deletion restored. The \texttt{jp-evalb} column
+retains punctuation and applies its native category normalization.}
+\label{tab:spmrl-results}
+\end{table*}

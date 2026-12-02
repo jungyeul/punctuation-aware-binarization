@@ -1,0 +1,401 @@
+{
+  "policy": "Disjoint native jp-evalb span slices using fixed gold punctuation POS positions; corpus micro F1, no per-symbol macro averaging.",
+  "results": [
+    {
+      "sentences": 946,
+      "punctuation_free": {
+        "matched": 8772,
+        "gold": 9702,
+        "predicted": 9764,
+        "F1": 90.12637419089695
+      },
+      "punctuation_bearing": {
+        "matched": 3718,
+        "gold": 4110,
+        "predicted": 4167,
+        "F1": 89.83931376102453
+      },
+      "raw_predictions_sha256": "752035b8fa56f4bab40d5da1d27345b7546abaacee92e98159e85f08c871d254",
+      "corpus": "basque",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 946,
+      "punctuation_free": {
+        "matched": 8821,
+        "gold": 9702,
+        "predicted": 9717,
+        "F1": 90.84916834028529
+      },
+      "punctuation_bearing": {
+        "matched": 3709,
+        "gold": 4110,
+        "predicted": 4119,
+        "F1": 90.14461052375745
+      },
+      "raw_predictions_sha256": "d5f97c3903bbaa733c3f940dc1b49576124226ef5dc98fe238c6516abdd70878",
+      "corpus": "basque",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 348,
+      "punctuation_free": {
+        "matched": 6579,
+        "gold": 7383,
+        "predicted": 7245,
+        "F1": 89.95077932731748
+      },
+      "punctuation_bearing": {
+        "matched": 1144,
+        "gold": 1337,
+        "predicted": 1333,
+        "F1": 85.69288389513109
+      },
+      "raw_predictions_sha256": "4e0364fb38002dca51a27e304258b0e9f2fdc696608c61a13bb123029f021394",
+      "corpus": "ctb",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 348,
+      "punctuation_free": {
+        "matched": 6647,
+        "gold": 7383,
+        "predicted": 7226,
+        "F1": 90.99869943185708
+      },
+      "punctuation_bearing": {
+        "matched": 1167,
+        "gold": 1337,
+        "predicted": 1325,
+        "F1": 87.67843726521413
+      },
+      "raw_predictions_sha256": "e48643d8ff0f5eab975508500b4a9d68d19445b6e392d389a5105a5b94fe6655",
+      "corpus": "ctb",
+      "method": "corenlp-head"
+    },
+    {
+      "sentences": 348,
+      "punctuation_free": {
+        "matched": 6600,
+        "gold": 7383,
+        "predicted": 7219,
+        "F1": 90.3985755375976
+      },
+      "punctuation_bearing": {
+        "matched": 1147,
+        "gold": 1337,
+        "predicted": 1327,
+        "F1": 86.11111111111111
+      },
+      "raw_predictions_sha256": "e219aa722ef605fbdb225601f67e7589e649550f2a29c1485770005746291845",
+      "corpus": "ctb",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 2541,
+      "punctuation_free": {
+        "matched": 34829,
+        "gold": 39142,
+        "predicted": 39213,
+        "F1": 88.90051687831026
+      },
+      "punctuation_bearing": {
+        "matched": 9158,
+        "gold": 11448,
+        "predicted": 11345,
+        "F1": 80.35800465055061
+      },
+      "raw_predictions_sha256": "3b806405cb01e80f9cdb9c0b36f30b39d904b43c354dbd1e3cd7903693241fa1",
+      "corpus": "french",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 2541,
+      "punctuation_free": {
+        "matched": 34753,
+        "gold": 39142,
+        "predicted": 39034,
+        "F1": 88.90963978714694
+      },
+      "punctuation_bearing": {
+        "matched": 9091,
+        "gold": 11448,
+        "predicted": 11115,
+        "F1": 80.58325577272525
+      },
+      "raw_predictions_sha256": "55eccb3d3c11748cad625b89ff7080278d3380998447898abbf14b39c390a7a2",
+      "corpus": "french",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 5000,
+      "punctuation_free": {
+        "matched": 33718,
+        "gold": 38611,
+        "predicted": 37401,
+        "F1": 88.71757090985633
+      },
+      "punctuation_bearing": {
+        "matched": 4547,
+        "gold": 4550,
+        "predicted": 4570,
+        "F1": 99.71491228070175
+      },
+      "raw_predictions_sha256": "988cc5d731db8049e89101c427f5dc02a6befe7685d8e59c38e3233d62885881",
+      "corpus": "german",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 5000,
+      "punctuation_free": {
+        "matched": 34023,
+        "gold": 38611,
+        "predicted": 37410,
+        "F1": 89.50947764433512
+      },
+      "punctuation_bearing": {
+        "matched": 4549,
+        "gold": 4550,
+        "predicted": 4561,
+        "F1": 99.85731533311382
+      },
+      "raw_predictions_sha256": "4d6e5944fe3dd2fa36fa6903185459fff21e67f594fff872b987bfbf8b193a0f",
+      "corpus": "german",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 716,
+      "punctuation_free": {
+        "matched": 27330,
+        "gold": 29108,
+        "predicted": 29268,
+        "F1": 93.63437028915993
+      },
+      "punctuation_bearing": {
+        "matched": 4305,
+        "gold": 4942,
+        "predicted": 4918,
+        "F1": 87.32251521298174
+      },
+      "raw_predictions_sha256": "59edc84e0e4d0eb073078ca4902cfdc0e4cb11c1dcf3663ffd0c2db80ab9e469",
+      "corpus": "hebrew",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 716,
+      "punctuation_free": {
+        "matched": 27371,
+        "gold": 29108,
+        "predicted": 29294,
+        "F1": 93.73309133248861
+      },
+      "punctuation_bearing": {
+        "matched": 4385,
+        "gold": 4942,
+        "predicted": 4904,
+        "F1": 89.07170424537884
+      },
+      "raw_predictions_sha256": "035dd375115fcd32ceb022afd11c0329fc6a045f869f659cccb53c016013192a",
+      "corpus": "hebrew",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 1009,
+      "punctuation_free": {
+        "matched": 15967,
+        "gold": 16793,
+        "predicted": 16782,
+        "F1": 95.11243484735667
+      },
+      "punctuation_bearing": {
+        "matched": 2854,
+        "gold": 3158,
+        "predicted": 3079,
+        "F1": 91.51835818502485
+      },
+      "raw_predictions_sha256": "7c1c0faafea4c8af835a9ef007ae58a97aecd2bdad4652711a1deeb5efa721c5",
+      "corpus": "hungarian",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 1009,
+      "punctuation_free": {
+        "matched": 15997,
+        "gold": 16793,
+        "predicted": 16840,
+        "F1": 95.12680997829513
+      },
+      "punctuation_bearing": {
+        "matched": 2869,
+        "gold": 3158,
+        "predicted": 3064,
+        "F1": 92.22115075538412
+      },
+      "raw_predictions_sha256": "e2bfd84c93d5b108b4a6e49a23df3533bf720846cf4667c8d5c222189cd9968c",
+      "corpus": "hungarian",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 2287,
+      "punctuation_free": {
+        "matched": 22210,
+        "gold": 25383,
+        "predicted": 25350,
+        "F1": 87.55642284114876
+      },
+      "punctuation_bearing": {
+        "matched": 9465,
+        "gold": 10309,
+        "predicted": 10603,
+        "F1": 90.5221882172915
+      },
+      "raw_predictions_sha256": "91d56406ca6d52d917a3a15ba4084fd1c466f00885636e6f2fe9b99d21a9047a",
+      "corpus": "korean",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 2287,
+      "punctuation_free": {
+        "matched": 22269,
+        "gold": 25383,
+        "predicted": 25312,
+        "F1": 87.85481802939145
+      },
+      "punctuation_bearing": {
+        "matched": 9434,
+        "gold": 10309,
+        "predicted": 10549,
+        "F1": 90.45929619330713
+      },
+      "raw_predictions_sha256": "14e3ca7c8d71e91184e835a8d0b31ac9c90b0d3f53fe4117fcfd63b5234b4b60",
+      "corpus": "korean",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 822,
+      "punctuation_free": {
+        "matched": 18103,
+        "gold": 18910,
+        "predicted": 18850,
+        "F1": 95.88453389830508
+      },
+      "punctuation_bearing": {
+        "matched": 3071,
+        "gold": 3215,
+        "predicted": 3264,
+        "F1": 94.79858002778207
+      },
+      "raw_predictions_sha256": "a987e1330abe4778ebcbc5a126dde0c41b508554c8c28b195b6165456d5166ea",
+      "corpus": "polish",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 822,
+      "punctuation_free": {
+        "matched": 18096,
+        "gold": 18910,
+        "predicted": 18845,
+        "F1": 95.86015097338101
+      },
+      "punctuation_bearing": {
+        "matched": 3092,
+        "gold": 3215,
+        "predicted": 3266,
+        "F1": 95.41737386205833
+      },
+      "raw_predictions_sha256": "86fe28cc7648dc6310262d8681afc8c50a9da87a929618d388d8604ba563eec3",
+      "corpus": "polish",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 2416,
+      "punctuation_free": {
+        "matched": 34172,
+        "gold": 36247,
+        "predicted": 35867,
+        "F1": 94.77216629225948
+      },
+      "punctuation_bearing": {
+        "matched": 7233,
+        "gold": 8029,
+        "predicted": 8153,
+        "F1": 89.39562476826103
+      },
+      "raw_predictions_sha256": "8aedbbae90983d6b9c95b7a6f87a9d650808240acea167fa76928602d51fc6ec",
+      "corpus": "ptb",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 2416,
+      "punctuation_free": {
+        "matched": 34253,
+        "gold": 36247,
+        "predicted": 35963,
+        "F1": 94.87051654895444
+      },
+      "punctuation_bearing": {
+        "matched": 7221,
+        "gold": 8029,
+        "predicted": 8110,
+        "F1": 89.48509820930664
+      },
+      "raw_predictions_sha256": "a1f75ca3572a53242f5e0901769b8f14d9189f03bf320fe0c68a17cb7a495dc4",
+      "corpus": "ptb",
+      "method": "corenlp-head"
+    },
+    {
+      "sentences": 2416,
+      "punctuation_free": {
+        "matched": 34359,
+        "gold": 36247,
+        "predicted": 36237,
+        "F1": 94.80437061972297
+      },
+      "punctuation_bearing": {
+        "matched": 7170,
+        "gold": 8029,
+        "predicted": 7961,
+        "F1": 89.68105065666042
+      },
+      "raw_predictions_sha256": "7bcc422c929c6f55050d89fa4ff04bd146ef50f8c644c026f710c7c3f411c4fe",
+      "corpus": "ptb",
+      "method": "right-branching"
+    },
+    {
+      "sentences": 666,
+      "punctuation_free": {
+        "matched": 6689,
+        "gold": 7469,
+        "predicted": 7516,
+        "F1": 89.27594260927594
+      },
+      "punctuation_bearing": {
+        "matched": 947,
+        "gold": 1223,
+        "predicted": 1216,
+        "F1": 77.65477654776548
+      },
+      "raw_predictions_sha256": "810245b07d4619e07e459227a7f82bd45828ddc10947fea005390e08aa69f3a2",
+      "corpus": "swedish",
+      "method": "bert-head"
+    },
+    {
+      "sentences": 666,
+      "punctuation_free": {
+        "matched": 6660,
+        "gold": 7469,
+        "predicted": 7412,
+        "F1": 89.51011356763658
+      },
+      "punctuation_bearing": {
+        "matched": 961,
+        "gold": 1223,
+        "predicted": 1181,
+        "F1": 79.95008319467554
+      },
+      "raw_predictions_sha256": "20619bb2b31c462e4854a4b6ed4b345f198f0df6b4b72c6353b93fb5d6078280",
+      "corpus": "swedish",
+      "method": "right-branching"
+    }
+  ]
+}

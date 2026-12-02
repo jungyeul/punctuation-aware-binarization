@@ -1,0 +1,242 @@
+{
+  "basque": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 49,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "e83a1d183cf9343f1bf8230001ff90016c0f705c0b0f95a80f804cf9149b1268",
+        "dev": "863b11280166aa64a2a13675d77914d76d1d77734e0ef5d725e435e7222032ab",
+        "test": "26a1ffc92835790f582c525b22612631cc3c493395517e3438abc686c069b4a2"
+      },
+      "unique_structures_truncated": {
+        "train": 0,
+        "dev": 0,
+        "test": 0
+      }
+    },
+    "checkpoint_sha256": "b0b2cbb146e12d295805b433926322b21bbd10e41bcde26e50fed5a25c9cda0a"
+  },
+  "ctb": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 64,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "c3301bb4e5c429661ed72becd8a935d34fb6c5cab684d1c57fa92d68523d092a",
+        "dev": "1d985ef713af67d4b10c67966fba7c70c9fc72435f7611c47fc32c4172c85c18",
+        "test": "e19bbedd97e9e07e6eb61225aedfa8b31faad6568dffd10934f0d7b47c855901"
+      },
+      "unique_structures_truncated": {
+        "train": 0,
+        "dev": 1,
+        "test": 0
+      }
+    },
+    "checkpoint_sha256": "696930c6c378cc90ce4c051be47d5b7dc5ae21997c8c8aa23114fba767a89f59"
+  },
+  "french": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 49,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "851dd9be9ca269c81f989e0ed4c76aab0eb793107780534987b0f076e81a1e3a",
+        "dev": "322892430f7a62909748a1817e8a580b78da06acb143be168603f67563c50bf5",
+        "test": "4684d3dea14a6e85814fce25b752437f7e2273530491edba02af35defe782a45"
+      },
+      "unique_structures_truncated": {
+        "train": 19,
+        "dev": 2,
+        "test": 1
+      }
+    },
+    "checkpoint_sha256": "68faf75443895e84c5ba9595be30ff54630a6b2217c289d960dc9be136ea5361"
+  },
+  "german": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 60,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "b808b2ec915a74c49bb722c04d6f0c62b9bd84d92f9e0881ff5c547663619868",
+        "dev": "e66a4fc370c4d1367101f53da7e56a07ff4f290e5add40eff29c77ed1678fc6d",
+        "test": "2325c0701a247d57c97c2cc924f793cdd1425a0b1ad5f008b9cdb8cce1ad47ef"
+      },
+      "unique_structures_truncated": {
+        "train": 260,
+        "dev": 5,
+        "test": 42
+      }
+    },
+    "checkpoint_sha256": "9dd9cf85d1a2fd903f67454bddf1565fc0130d11742f961142798ece9b9cb8d7"
+  },
+  "hebrew": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 49,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "16fe84d0d1db2b8b805783ec74a0f9aa0c8eed5b0c2999f5ec3d903298643c35",
+        "dev": "15e2c11ca3c0916abd1d238410cb0cb3d930d60d252a50404fb731bbd13d019b",
+        "test": "8a2f7e3c44159aa09ec7665c760defcbc9f27f696749eac3ea40d132445d6b15"
+      },
+      "unique_structures_truncated": {
+        "train": 49,
+        "dev": 1,
+        "test": 8
+      }
+    },
+    "checkpoint_sha256": "9e436ffaaed6da6e1c772cd3b6ef42240fc2c01b93782effcacaef182b067228"
+  },
+  "hungarian": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 49,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "b40303a132a67c9955cb3f1dd90504ff109ecddcc2237acd7bfed5241ee9e40b",
+        "dev": "b992d1fa3b6d348c315eb44e3eca074f31293f06105f9331e00092340a2b6895",
+        "test": "b78985ab44c7a99d3f2a66b127b15f7770d7a08f0491e366646c4fad8bc5d351"
+      },
+      "unique_structures_truncated": {
+        "train": 11,
+        "dev": 3,
+        "test": 0
+      }
+    },
+    "checkpoint_sha256": "19698a3cdf827d7eced260dbfb2c226c7c8c043882c90b66b7cbb0b2eebb2b2d"
+  },
+  "korean": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 49,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "7380d4ae40d176b97a653dc622fdbf87fee38713ee6d2eee6287935d1b4245c7",
+        "dev": "120095a3ca1f3704acd4d7abcf99a0ffe0a13b206b593b3c43efc015a9b722bb",
+        "test": "9d8fef8c7abee86daa7f978a8234ebd14eb3cdaa4f34ce9bf728b9af3b289c86"
+      },
+      "unique_structures_truncated": {
+        "train": 0,
+        "dev": 0,
+        "test": 0
+      }
+    },
+    "checkpoint_sha256": "7a11bf6b453f962e0b853901ef6f53a22d02a39c864fc11d88fc7ef281cb9c3a"
+  },
+  "polish": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 49,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "fbcbb97351045c03ed96901ed0def54bc8722860dfebc4434449c4a71c9f89da",
+        "dev": "b221e39b614a5c6b34c4c3edc5d39f839b8233dc89a774ec41b51ab967e3b75a",
+        "test": "d626c8d00ce82e4b96f191912b9e3c0fa0de2228018cbd422752ad3e56d8cfc1"
+      },
+      "unique_structures_truncated": {
+        "train": 0,
+        "dev": 0,
+        "test": 0
+      }
+    },
+    "checkpoint_sha256": "2baa9b52cc38dc71c6cc8ca53a09eaf910a29a655149af35815ead3abaf451a0"
+  },
+  "ptb": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 51,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "c37b60c7367a823b747fde2e887c1ef062611d184057028d80eb52bd11c8f4b4",
+        "dev": "70f867eadc13cacc5949d5344d06d1a02101a4152cc1b123321ead73f0b78a52",
+        "test": "d4da52259c2f2afae44d27dbf219d9f0dd314dd6c22839fb72dc848e734b0a9c"
+      },
+      "unique_structures_truncated": {
+        "train": 0,
+        "dev": 0,
+        "test": 0
+      }
+    },
+    "checkpoint_sha256": "c705d65ad39f31c6ad7667e34f34dfe9219b43744eaff38652b0fdee1ecbbab4"
+  },
+  "swedish": {
+    "config": {
+      "backbone": "bert-base-uncased",
+      "classes": 49,
+      "max_length": 64,
+      "seed": 1111,
+      "epochs": 10,
+      "batch_size": 16,
+      "lr": 2e-05,
+      "supervision": "unique_constituent",
+      "labels": "original parent and child labels, including functional suffixes",
+      "prepared_hashes": {
+        "train": "766716b5a1367d465459de70208731c74140a7b5d700eff459a25d7df6736830",
+        "dev": "128ea9e1b05a03e31e0568c73a8b305e9ea7f0cbe835e60f854d48f554058fe0",
+        "test": "16e531d5349188f37c6ba55a764f43667fe42bef5ff53467670b0afee3627b8d"
+      },
+      "unique_structures_truncated": {
+        "train": 1,
+        "dev": 0,
+        "test": 1
+      }
+    },
+    "checkpoint_sha256": "ad3ecaf53ff94e7f81baa3f8cd7f4c5ad954f225fa4bda0c0f551279b914d572"
+  }
+}

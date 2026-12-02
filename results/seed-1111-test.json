@@ -1,0 +1,1285 @@
+{
+  "seed": 1111,
+  "epochs": 10,
+  "checkpoint_selection": "lowest development action NLL",
+  "parser_input": "Shared frozen Stanza predicted POS",
+  "results": [
+    {
+      "corpus": "basque",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 4,
+      "official": {
+        "sentences": 946,
+        "tokens": 11457,
+        "xpos_accuracy": 96.82290302871607,
+        "labeled_precision": 90.11,
+        "labeled_recall": 90.86,
+        "labeled_F1": 90.48,
+        "counts": {
+          "sentences": 946,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 946
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.basque.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.basque.prm": "db9d89608e23059ac72a890cd157606da98f75eaab4e1d9db86758b88a579c78"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 90.040730995206,
+        "labeled_precision": 89.65616251525375,
+        "labeled_recall": 90.42861280046337,
+        "matched": 12490,
+        "gold": 13812,
+        "predicted": 13931,
+        "sentences": 946,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "752035b8fa56f4bab40d5da1d27345b7546abaacee92e98159e85f08c871d254",
+          "targets": "caff90c4e700e057a7e49f05a87affb6fa216da2582c037ed177e082ac532eae"
+        }
+      }
+    },
+    {
+      "corpus": "basque",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 946,
+        "tokens": 11457,
+        "xpos_accuracy": 96.82290302871607,
+        "labeled_precision": 90.91,
+        "labeled_recall": 91.04,
+        "labeled_F1": 90.97,
+        "counts": {
+          "sentences": 946,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 946
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.basque.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.basque.prm": "db9d89608e23059ac72a890cd157606da98f75eaab4e1d9db86758b88a579c78"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 90.6394675925926,
+        "labeled_precision": 90.56085573865279,
+        "labeled_recall": 90.7182160440197,
+        "matched": 12530,
+        "gold": 13812,
+        "predicted": 13836,
+        "sentences": 946,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "d5f97c3903bbaa733c3f940dc1b49576124226ef5dc98fe238c6516abdd70878",
+          "targets": "1c848762a488925bcaf89d4af895bfedf5c89390a38a983133e6ebc65b90d1cf"
+        }
+      }
+    },
+    {
+      "corpus": "ctb",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 2,
+      "official": {
+        "sentences": 348,
+        "tokens": 8008,
+        "xpos_accuracy": 97.31518481518482,
+        "labeled_precision": 90.08,
+        "labeled_recall": 88.61,
+        "labeled_F1": 89.34,
+        "counts": {
+          "sentences": 348,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 348
+        },
+        "protocol": {
+          "scorer": "EVALB",
+          "parameter": "COLLINS_ch.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Native EVALB deletion",
+          "sources": {
+            "evalb.c": "f820089825faf91fa9b717ee99991ee4b2790a5b7f3a28eaf783b0328a15f948",
+            "COLLINS_ch.prm": "f73a38facded7c876936aed4281ab723918531f6e613288c04b4060e02e4ae7b"
+          },
+          "compiled_source_sha256": "a12dc9013a8aa229cc657f094900b6ef394348d34b7e89640fb2452b90d0d5b2"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 89.29355994912707,
+        "labeled_precision": 90.03264164140825,
+        "labeled_recall": 88.56651376146789,
+        "matched": 7723,
+        "gold": 8720,
+        "predicted": 8578,
+        "sentences": 348,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "4e0364fb38002dca51a27e304258b0e9f2fdc696608c61a13bb123029f021394",
+          "targets": "5cf39903871318e11b0f36818d4c5a0640a6ad4d7ced62d552ccf479f306b098"
+        }
+      }
+    },
+    {
+      "corpus": "ctb",
+      "method": "corenlp-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 2,
+      "official": {
+        "sentences": 348,
+        "tokens": 8008,
+        "xpos_accuracy": 97.31518481518482,
+        "labeled_precision": 91.4,
+        "labeled_recall": 89.63,
+        "labeled_F1": 90.51,
+        "counts": {
+          "sentences": 348,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 348
+        },
+        "protocol": {
+          "scorer": "EVALB",
+          "parameter": "COLLINS_ch.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Native EVALB deletion",
+          "sources": {
+            "evalb.c": "f820089825faf91fa9b717ee99991ee4b2790a5b7f3a28eaf783b0328a15f948",
+            "COLLINS_ch.prm": "f73a38facded7c876936aed4281ab723918531f6e613288c04b4060e02e4ae7b"
+          },
+          "compiled_source_sha256": "a12dc9013a8aa229cc657f094900b6ef394348d34b7e89640fb2452b90d0d5b2"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 90.48694343118522,
+        "labeled_precision": 91.38112501461818,
+        "labeled_recall": 89.61009174311927,
+        "matched": 7814,
+        "gold": 8720,
+        "predicted": 8551,
+        "sentences": 348,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "e48643d8ff0f5eab975508500b4a9d68d19445b6e392d389a5105a5b94fe6655",
+          "targets": "bd9d486add88e6731248205cf959894e8049f474b6ab505bfe8feacffa4bdb11"
+        }
+      }
+    },
+    {
+      "corpus": "ctb",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 2,
+      "official": {
+        "sentences": 348,
+        "tokens": 8008,
+        "xpos_accuracy": 97.31518481518482,
+        "labeled_precision": 90.67,
+        "labeled_recall": 88.86,
+        "labeled_F1": 89.76,
+        "counts": {
+          "sentences": 348,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 348
+        },
+        "protocol": {
+          "scorer": "EVALB",
+          "parameter": "COLLINS_ch.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Native EVALB deletion",
+          "sources": {
+            "evalb.c": "f820089825faf91fa9b717ee99991ee4b2790a5b7f3a28eaf783b0328a15f948",
+            "COLLINS_ch.prm": "f73a38facded7c876936aed4281ab723918531f6e613288c04b4060e02e4ae7b"
+          },
+          "compiled_source_sha256": "a12dc9013a8aa229cc657f094900b6ef394348d34b7e89640fb2452b90d0d5b2"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 89.73705548476775,
+        "labeled_precision": 90.65059677041891,
+        "labeled_recall": 88.84174311926606,
+        "matched": 7747,
+        "gold": 8720,
+        "predicted": 8546,
+        "sentences": 348,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "e219aa722ef605fbdb225601f67e7589e649550f2a29c1485770005746291845",
+          "targets": "5c42f0ac66b57168595f8f5f62b4f4961d2ac41b7e9eb13e97c88fbb84e7cb2a"
+        }
+      }
+    },
+    {
+      "corpus": "french",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 2541,
+        "tokens": 75216,
+        "xpos_accuracy": 98.30754094873431,
+        "labeled_precision": 88.59,
+        "labeled_recall": 88.53,
+        "labeled_F1": 88.56,
+        "counts": {
+          "sentences": 2541,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 2541
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.french.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.french.prm": "88542a63f2200d04b56739a3fbe02e788e9fb0bfad3e01931b375cd358a7d36f"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 86.97552101870527,
+        "labeled_precision": 87.00304600656672,
+        "labeled_recall": 86.94801344139158,
+        "matched": 43987,
+        "gold": 50590,
+        "predicted": 50558,
+        "sentences": 2541,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "3b806405cb01e80f9cdb9c0b36f30b39d904b43c354dbd1e3cd7903693241fa1",
+          "targets": "17e6b8b7ccacc0a460a6a73671bff48a63b733017a7e02f9be979b66d136af0d"
+        }
+      }
+    },
+    {
+      "corpus": "french",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 2541,
+        "tokens": 75216,
+        "xpos_accuracy": 98.30754094873431,
+        "labeled_precision": 88.98,
+        "labeled_recall": 88.2,
+        "labeled_F1": 88.59,
+        "counts": {
+          "sentences": 2541,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 2541
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.french.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.french.prm": "88542a63f2200d04b56739a3fbe02e788e9fb0bfad3e01931b375cd358a7d36f"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 87.04473937601128,
+        "labeled_precision": 87.4274661508704,
+        "labeled_recall": 86.6653488831785,
+        "matched": 43844,
+        "gold": 50590,
+        "predicted": 50149,
+        "sentences": 2541,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "55eccb3d3c11748cad625b89ff7080278d3380998447898abbf14b39c390a7a2",
+          "targets": "ee80a8ccf7de01e31da2e54f503cacee929be39689585a499d1f1e237198e30a"
+        }
+      }
+    },
+    {
+      "corpus": "german",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 2,
+      "official": {
+        "sentences": 5000,
+        "tokens": 92004,
+        "xpos_accuracy": 98.7848354419373,
+        "labeled_precision": 90.13,
+        "labeled_recall": 87.35,
+        "labeled_F1": 88.72,
+        "counts": {
+          "sentences": 5000,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 5000
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.german.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.german.prm": "58392d15c268156b786c11c1cf524079349291d749b249c1b5875b4959b38ea4"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 89.89569139688953,
+        "labeled_precision": 91.17009363608206,
+        "labeled_recall": 88.6564259400848,
+        "matched": 38265,
+        "gold": 43161,
+        "predicted": 41971,
+        "sentences": 5000,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "988cc5d731db8049e89101c427f5dc02a6befe7685d8e59c38e3233d62885881",
+          "targets": "c13ca382840404be056b1399f3638c451966d60ea7652b88d5219cac8fad2dc5"
+        }
+      }
+    },
+    {
+      "corpus": "german",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 5000,
+        "tokens": 92004,
+        "xpos_accuracy": 98.7848354419373,
+        "labeled_precision": 90.93,
+        "labeled_recall": 88.14,
+        "labeled_F1": 89.51,
+        "counts": {
+          "sentences": 5000,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 5000
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.german.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.german.prm": "58392d15c268156b786c11c1cf524079349291d749b249c1b5875b4959b38ea4"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 90.61692430578395,
+        "labeled_precision": 91.90155107097758,
+        "labeled_recall": 89.36771622529598,
+        "matched": 38572,
+        "gold": 43161,
+        "predicted": 41971,
+        "sentences": 5000,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "4d6e5944fe3dd2fa36fa6903185459fff21e67f594fff872b987bfbf8b193a0f",
+          "targets": "1b79a021f21f0e95e2e4a55f310bc37c5ba6b4f4830a6a385efa5bf38536490f"
+        }
+      }
+    },
+    {
+      "corpus": "hebrew",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 4,
+      "official": {
+        "sentences": 716,
+        "tokens": 16998,
+        "xpos_accuracy": 97.37027885633604,
+        "labeled_precision": 92.25,
+        "labeled_recall": 92.64,
+        "labeled_F1": 92.45,
+        "counts": {
+          "sentences": 716,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 716
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.hebrew.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.hebrew.prm": "140ec6d8eab2321052a5e1f3456eed8d1546c5f03ee7e1005f35737245672c44"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 92.72231666568966,
+        "labeled_precision": 92.53788100391974,
+        "labeled_recall": 92.90748898678414,
+        "matched": 31635,
+        "gold": 34050,
+        "predicted": 34186,
+        "sentences": 716,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "59edc84e0e4d0eb073078ca4902cfdc0e4cb11c1dcf3663ffd0c2db80ab9e469",
+          "targets": "07b5a702b09e60a65ada8bb33fba36b566f9a227167aa63ede320751e1ea07ff"
+        }
+      }
+    },
+    {
+      "corpus": "hebrew",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 4,
+      "official": {
+        "sentences": 716,
+        "tokens": 16998,
+        "xpos_accuracy": 97.37027885633604,
+        "labeled_precision": 92.52,
+        "labeled_recall": 92.95,
+        "labeled_F1": 92.74,
+        "counts": {
+          "sentences": 716,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 716
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.hebrew.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.hebrew.prm": "140ec6d8eab2321052a5e1f3456eed8d1546c5f03ee7e1005f35737245672c44"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 93.06060250849842,
+        "labeled_precision": 92.85923153400783,
+        "labeled_recall": 93.26284875183553,
+        "matched": 31756,
+        "gold": 34050,
+        "predicted": 34198,
+        "sentences": 716,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "035dd375115fcd32ceb022afd11c0329fc6a045f869f659cccb53c016013192a",
+          "targets": "d6117778e2aba1835b9ffa2148ec91756afb1a8e6e718779a0d24aa1a13f87a6"
+        }
+      }
+    },
+    {
+      "corpus": "hungarian",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 1009,
+        "tokens": 19908,
+        "xpos_accuracy": 98.20675105485232,
+        "labeled_precision": 94.65,
+        "labeled_recall": 94.2,
+        "labeled_F1": 94.42,
+        "counts": {
+          "sentences": 1009,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 1009
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.hungarian.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.hungarian.prm": "dc5f41f337f03d4692622fd48e4abd858b713e23db246c2582bad67493a8e960"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 94.5493820958505,
+        "labeled_precision": 94.76360706913046,
+        "labeled_recall": 94.33612350258133,
+        "matched": 18821,
+        "gold": 19951,
+        "predicted": 19861,
+        "sentences": 1009,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "7c1c0faafea4c8af835a9ef007ae58a97aecd2bdad4652711a1deeb5efa721c5",
+          "targets": "bff0f782d80684633ca2c35c284de2981c06d3c6f5475efefeb016c40380cd93"
+        }
+      }
+    },
+    {
+      "corpus": "hungarian",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 1009,
+        "tokens": 19908,
+        "xpos_accuracy": 98.20675105485232,
+        "labeled_precision": 94.63,
+        "labeled_recall": 94.4,
+        "labeled_F1": 94.52,
+        "counts": {
+          "sentences": 1009,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 1009
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.hungarian.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.hungarian.prm": "dc5f41f337f03d4692622fd48e4abd858b713e23db246c2582bad67493a8e960"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 94.67319031489149,
+        "labeled_precision": 94.78496784565917,
+        "labeled_recall": 94.56167610646082,
+        "matched": 18866,
+        "gold": 19951,
+        "predicted": 19904,
+        "sentences": 1009,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "e2bfd84c93d5b108b4a6e49a23df3533bf720846cf4667c8d5c222189cd9968c",
+          "targets": "57d65a7dcf109b17e17dc946808d443ff12b702e0efea08c2c32c98ce3ed1b0a"
+        }
+      }
+    },
+    {
+      "corpus": "korean",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 2287,
+        "tokens": 28366,
+        "xpos_accuracy": 83.47669745469929,
+        "labeled_precision": 88.13,
+        "labeled_recall": 88.77,
+        "labeled_F1": 88.45,
+        "counts": {
+          "sentences": 2287,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 2287
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.korean.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.korean.prm": "f0312eeebed0f29c54dcef36c41366378ce05be62389698608f392c58a629230"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 88.42208109428432,
+        "labeled_precision": 88.10113203348817,
+        "labeled_recall": 88.74537711531995,
+        "matched": 31675,
+        "gold": 35692,
+        "predicted": 35953,
+        "sentences": 2287,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "91d56406ca6d52d917a3a15ba4084fd1c466f00885636e6f2fe9b99d21a9047a",
+          "targets": "1698c03302639a85c1821e474d4c1ce396a4072ee2b9045b7d31935ddeb195f6"
+        }
+      }
+    },
+    {
+      "corpus": "korean",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 2287,
+        "tokens": 28366,
+        "xpos_accuracy": 83.47669745469929,
+        "labeled_precision": 88.42,
+        "labeled_recall": 88.84,
+        "labeled_F1": 88.63,
+        "counts": {
+          "sentences": 2287,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 2287
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.korean.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.korean.prm": "f0312eeebed0f29c54dcef36c41366378ce05be62389698608f392c58a629230"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 88.61403435215854,
+        "labeled_precision": 88.40523130977942,
+        "labeled_recall": 88.8238260674661,
+        "matched": 31703,
+        "gold": 35692,
+        "predicted": 35861,
+        "sentences": 2287,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "14e3ca7c8d71e91184e835a8d0b31ac9c90b0d3f53fe4117fcfd63b5234b4b60",
+          "targets": "4583bcbe823487789b5b2dbe3ef44d954c889858ed6c7abb2c170baac83d6a1b"
+        }
+      }
+    },
+    {
+      "corpus": "polish",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 2,
+      "official": {
+        "sentences": 822,
+        "tokens": 8331,
+        "xpos_accuracy": 98.72764374024727,
+        "labeled_precision": 95.71,
+        "labeled_recall": 95.66,
+        "labeled_F1": 95.68,
+        "counts": {
+          "sentences": 822,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 822
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.polish.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.polish.prm": "63d9a25b0f7e531f647021ed4f4f93f0e1bdfe41f1c520395869d2920dd72382"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 95.72549108252899,
+        "labeled_precision": 95.7492990865515,
+        "labeled_recall": 95.70169491525424,
+        "matched": 21174,
+        "gold": 22125,
+        "predicted": 22114,
+        "sentences": 822,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "a987e1330abe4778ebcbc5a126dde0c41b508554c8c28b195b6165456d5166ea",
+          "targets": "581bdabc0b288b853177be5acf5be899c97d70365b303e261721c722fb377d8d"
+        }
+      }
+    },
+    {
+      "corpus": "polish",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 4,
+      "official": {
+        "sentences": 822,
+        "tokens": 8331,
+        "xpos_accuracy": 98.72764374024727,
+        "labeled_precision": 95.73,
+        "labeled_recall": 95.67,
+        "labeled_F1": 95.7,
+        "counts": {
+          "sentences": 822,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 822
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.polish.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.polish.prm": "63d9a25b0f7e531f647021ed4f4f93f0e1bdfe41f1c520395869d2920dd72382"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 95.79527986255539,
+        "labeled_precision": 95.8256071638551,
+        "labeled_recall": 95.76497175141243,
+        "matched": 21188,
+        "gold": 22125,
+        "predicted": 22111,
+        "sentences": 822,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "86fe28cc7648dc6310262d8681afc8c50a9da87a929618d388d8604ba563eec3",
+          "targets": "500e2c887b60a01ba04f48de5bcaa5459daf5c8f3e69e3d5ff412f3faf5a3bf9"
+        }
+      }
+    },
+    {
+      "corpus": "ptb",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 2416,
+        "tokens": 56684,
+        "xpos_accuracy": 98.1705595935361,
+        "labeled_precision": 94.73,
+        "labeled_recall": 94.18,
+        "labeled_F1": 94.46,
+        "counts": {
+          "sentences": 2416,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 2416
+        },
+        "protocol": {
+          "scorer": "EVALB",
+          "parameter": "COLLINS.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Native EVALB deletion",
+          "sources": {
+            "evalb.c": "f820089825faf91fa9b717ee99991ee4b2790a5b7f3a28eaf783b0328a15f948",
+            "COLLINS.prm": "33c35ea3c99a7ba29a060f9448163280297a03be4b5c53d388bdfaf5f5119ad7"
+          },
+          "compiled_source_sha256": "a12dc9013a8aa229cc657f094900b6ef394348d34b7e89640fb2452b90d0d5b2"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 93.78680800942286,
+        "labeled_precision": 94.05951840072694,
+        "labeled_recall": 93.51567440599874,
+        "matched": 41405,
+        "gold": 44276,
+        "predicted": 44020,
+        "sentences": 2416,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "8aedbbae90983d6b9c95b7a6f87a9d650808240acea167fa76928602d51fc6ec",
+          "targets": "42b661efddff5f87e176184961a3cfdc2cf4e7f2c1715c58a7771931fc17e02d"
+        }
+      }
+    },
+    {
+      "corpus": "ptb",
+      "method": "corenlp-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 3,
+      "official": {
+        "sentences": 2416,
+        "tokens": 56684,
+        "xpos_accuracy": 98.1705595935361,
+        "labeled_precision": 94.79,
+        "labeled_recall": 94.36,
+        "labeled_F1": 94.57,
+        "counts": {
+          "sentences": 2416,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 2416
+        },
+        "protocol": {
+          "scorer": "EVALB",
+          "parameter": "COLLINS.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Native EVALB deletion",
+          "sources": {
+            "evalb.c": "f820089825faf91fa9b717ee99991ee4b2790a5b7f3a28eaf783b0328a15f948",
+            "COLLINS.prm": "33c35ea3c99a7ba29a060f9448163280297a03be4b5c53d388bdfaf5f5119ad7"
+          },
+          "compiled_source_sha256": "a12dc9013a8aa229cc657f094900b6ef394348d34b7e89640fb2452b90d0d5b2"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 93.886744615106,
+        "labeled_precision": 94.1029655344542,
+        "labeled_recall": 93.67151504200922,
+        "matched": 41474,
+        "gold": 44276,
+        "predicted": 44073,
+        "sentences": 2416,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "a1f75ca3572a53242f5e0901769b8f14d9189f03bf320fe0c68a17cb7a495dc4",
+          "targets": "7fce120c46044acae15898020407767eaafb3bc94a6bd9035e74e60ed39e6fb8"
+        }
+      }
+    },
+    {
+      "corpus": "ptb",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 4,
+      "official": {
+        "sentences": 2416,
+        "tokens": 56684,
+        "xpos_accuracy": 98.1705595935361,
+        "labeled_precision": 94.47,
+        "labeled_recall": 94.31,
+        "labeled_F1": 94.39,
+        "counts": {
+          "sentences": 2416,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 2416
+        },
+        "protocol": {
+          "scorer": "EVALB",
+          "parameter": "COLLINS.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Native EVALB deletion",
+          "sources": {
+            "evalb.c": "f820089825faf91fa9b717ee99991ee4b2790a5b7f3a28eaf783b0328a15f948",
+            "COLLINS.prm": "33c35ea3c99a7ba29a060f9448163280297a03be4b5c53d388bdfaf5f5119ad7"
+          },
+          "compiled_source_sha256": "a12dc9013a8aa229cc657f094900b6ef394348d34b7e89640fb2452b90d0d5b2"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 93.87842756063928,
+        "labeled_precision": 93.96126521562061,
+        "labeled_recall": 93.79573583882916,
+        "matched": 41529,
+        "gold": 44276,
+        "predicted": 44198,
+        "sentences": 2416,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "7bcc422c929c6f55050d89fa4ff04bd146ef50f8c644c026f710c7c3f411c4fe",
+          "targets": "5d91a3553a043b1da983197c4639a43a66061a554380da9a98abadf242805fc3"
+        }
+      }
+    },
+    {
+      "corpus": "swedish",
+      "method": "bert-head",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 4,
+      "official": {
+        "sentences": 666,
+        "tokens": 10675,
+        "xpos_accuracy": 98.91334894613583,
+        "labeled_precision": 88.27,
+        "labeled_recall": 88.68,
+        "labeled_F1": 88.48,
+        "counts": {
+          "sentences": 666,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 666
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.swedish.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.swedish.prm": "e071a2c258c6a3907aa7c0b81b83bceac0d0da86db063f706407009cb324e317"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 87.64921946740128,
+        "labeled_precision": 87.44846541456711,
+        "labeled_recall": 87.8508973768983,
+        "matched": 7636,
+        "gold": 8692,
+        "predicted": 8732,
+        "sentences": 666,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "810245b07d4619e07e459227a7f82bd45828ddc10947fea005390e08aa69f3a2",
+          "targets": "c407a7c8a6c72bf1798f6637e5bfae49582bcd04ffc2c5c407f8975b5708c67e"
+        }
+      }
+    },
+    {
+      "corpus": "swedish",
+      "method": "right-branching",
+      "seed": 1111,
+      "completed_epochs": 10,
+      "best_epoch": 4,
+      "official": {
+        "sentences": 666,
+        "tokens": 10675,
+        "xpos_accuracy": 98.91334894613583,
+        "labeled_precision": 89.75,
+        "labeled_recall": 88.73,
+        "labeled_F1": 89.23,
+        "counts": {
+          "sentences": 666,
+          "errors": 0,
+          "skipped": 0,
+          "valid": 666
+        },
+        "protocol": {
+          "scorer": "EVALB_SPMRL",
+          "parameter": "spmrl-no-punct.swedish.prm",
+          "summary": "All",
+          "restore": "Explicit artificial-node removal; preserve unary nodes and surface token order",
+          "punctuation": "Excluded by reference POS and corpus-specific parameters",
+          "preterminals": "Reference POS for bracketing export only; parser input and raw predictions retain predicted POS",
+          "terminal_deletion": "Stock EVALB deletion restored in the SPMRL fork at compilation",
+          "sources": {
+            "evalb.c": "faa9e6749213af67d485f8ef76cad1d93c62be4990ddcf3a8647303db5fcf4c2",
+            "spmrl-no-punct.swedish.prm": "e071a2c258c6a3907aa7c0b81b83bceac0d0da86db063f706407009cb324e317"
+          },
+          "compiled_source_sha256": "1c5e8b396faad37442198942c001e3a4b7c51b812e76da6fb45ad16f4674d9c3"
+        }
+      },
+      "jp_evalb": {
+        "labeled_F1": 88.18050332658375,
+        "labeled_precision": 88.68846735715117,
+        "labeled_recall": 87.67832489645652,
+        "matched": 7621,
+        "gold": 8692,
+        "predicted": 8593,
+        "sentences": 666,
+        "errors": 0,
+        "skipped": 0,
+        "protocol": {
+          "scorer": "jp-evalb",
+          "punctuation": "retained",
+          "labels": "Native functional-suffix normalization; TOP excluded",
+          "alignment": "Declared identical sentence and token boundaries; every sentence retained",
+          "matching": "multiset",
+          "source_sha256": "500559eab86f4a1fcad35facd86daba87ba7b7cb70d96febf0b9e66eb77dfb6e"
+        },
+        "inputs_sha256": {
+          "predictions": "20619bb2b31c462e4854a4b6ed4b345f198f0df6b4b72c6353b93fb5d6078280",
+          "targets": "2a4f166d04346787d226dd8123b721813c607237ddc0c06ea5591b20323d59f2"
+        }
+      }
+    }
+  ],
+  "evaluation_contrast": "EVALB excludes corpus punctuation POS classes using reference tags only in scoring exports; native jp-evalb retains punctuation."
+}

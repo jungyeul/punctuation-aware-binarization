@@ -1,0 +1,106 @@
+{
+  "split": "train",
+  "policy": "Exact postorder static oracles; H(direction|binary category), weighted over all binary actions; identical sentence-level sequence lengths checked.",
+  "results": [
+    {
+      "corpus": "ptb",
+      "method": "bert-head",
+      "sentences": 39832,
+      "operators": {
+        "Shift": 950028,
+        "ReduceRight": 533475,
+        "ReduceLeft": 376721,
+        "ReduceUnary": 185900,
+        "Finish": 39832
+      },
+      "total": 2085956,
+      "left_reduction_percent": 41.388997534596946,
+      "conditional_direction_entropy_bits": 0.8136748711686214,
+      "binary_labels": 51,
+      "sequence_length_sha256": "bb69c619def7c5077a3f414aec4535701e88a827721565e402aa8851bdaf10ad"
+    },
+    {
+      "corpus": "ptb",
+      "method": "corenlp-head",
+      "sentences": 39832,
+      "operators": {
+        "Shift": 950028,
+        "ReduceRight": 388495,
+        "ReduceLeft": 521701,
+        "ReduceUnary": 185900,
+        "Finish": 39832
+      },
+      "total": 2085956,
+      "left_reduction_percent": 57.31743492610383,
+      "conditional_direction_entropy_bits": 0.5820479874820758,
+      "binary_labels": 51,
+      "sequence_length_sha256": "bb69c619def7c5077a3f414aec4535701e88a827721565e402aa8851bdaf10ad"
+    },
+    {
+      "corpus": "ptb",
+      "method": "right-branching",
+      "sentences": 39832,
+      "operators": {
+        "Shift": 950028,
+        "ReduceRight": 910196,
+        "ReduceUnary": 185900,
+        "Finish": 39832
+      },
+      "total": 2085956,
+      "left_reduction_percent": 0.0,
+      "conditional_direction_entropy_bits": 0.0,
+      "binary_labels": 51,
+      "sequence_length_sha256": "bb69c619def7c5077a3f414aec4535701e88a827721565e402aa8851bdaf10ad"
+    },
+    {
+      "corpus": "ctb",
+      "method": "bert-head",
+      "sentences": 17542,
+      "operators": {
+        "Shift": 479210,
+        "ReduceRight": 294458,
+        "ReduceLeft": 167210,
+        "ReduceUnary": 248557,
+        "Finish": 17542
+      },
+      "total": 1206977,
+      "left_reduction_percent": 36.21866796052574,
+      "conditional_direction_entropy_bits": 0.7078127768173843,
+      "binary_labels": 46,
+      "sequence_length_sha256": "17887a93a2834eebea569cca4c59b3c007c1a3e342748f43e087e4d809f01bbf"
+    },
+    {
+      "corpus": "ctb",
+      "method": "corenlp-head",
+      "sentences": 17542,
+      "operators": {
+        "Shift": 479210,
+        "ReduceRight": 309038,
+        "ReduceUnary": 248557,
+        "Finish": 17542,
+        "ReduceLeft": 152630
+      },
+      "total": 1206977,
+      "left_reduction_percent": 33.0605543377492,
+      "conditional_direction_entropy_bits": 0.5651549727861859,
+      "binary_labels": 46,
+      "sequence_length_sha256": "17887a93a2834eebea569cca4c59b3c007c1a3e342748f43e087e4d809f01bbf"
+    },
+    {
+      "corpus": "ctb",
+      "method": "right-branching",
+      "sentences": 17542,
+      "operators": {
+        "Shift": 479210,
+        "ReduceRight": 461668,
+        "ReduceUnary": 248557,
+        "Finish": 17542
+      },
+      "total": 1206977,
+      "left_reduction_percent": 0.0,
+      "conditional_direction_entropy_bits": 0.0,
+      "binary_labels": 46,
+      "sequence_length_sha256": "17887a93a2834eebea569cca4c59b3c007c1a3e342748f43e087e4d809f01bbf"
+    }
+  ]
+}
