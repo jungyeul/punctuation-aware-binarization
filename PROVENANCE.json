@@ -1,12 +1,7 @@
 {
-  "source_commit": "a7f31a0",
   "extracted_unchanged": {
-    "zeyao.py": "0d1c0145a2faa8ef6363fe36fa33a40b9a8d9405f3333f293fca8bf8c20e2249",
-    "NativeCoreNLPBinary.java": "a4ab523ebf347251a41d940eef1c322047a86f96025f17de34dd00bfcb228d26"
-  },
-  "original_zeyao_sources": {
-    "binarization_sha256": "0d73fa40625a308107cf08ab82d16d0cc06a25964544181da41aa889a594689f",
-    "punctuation_sha256": "cee49af3ea0a4909cd28e8fe969b03b70b47ba02442fcf822c0d2ec1c9db106d"
+    "NativeCoreNLPBinary.java": "a4ab523ebf347251a41d940eef1c322047a86f96025f17de34dd00bfcb228d26",
+    "punctuation.py": "0d1c0145a2faa8ef6363fe36fa33a40b9a8d9405f3333f293fca8bf8c20e2249"
   },
   "adaptation": "Only tree/JSONL utilities and preparation modules extracted; parser imports replaced with local tree utilities. Unused frequency-rule and joint-parser code excluded.",
   "results": {
@@ -18,5 +13,10 @@
     "punctuation-slices.tex": "95bc096edcac2642f7baeef5ac77ab695bc53081609b735b7ec0a6740fc50fdb",
     "seed-1111-test.json": "e66c162ae013a97d3cdad63283799742b9f3fa220660d3a8fb6b83c8dadb5ecb",
     "spmrl-results.tex": "3697f1bb52637246628711f8b81dde4468a25e80ee3ef00bf37188f9430989b1"
-  }
+  },
+  "original_punctuation_sources": {
+    "binarization_sha256": "0d73fa40625a308107cf08ab82d16d0cc06a25964544181da41aa889a594689f",
+    "punctuation_sha256": "cee49af3ea0a4909cd28e8fe969b03b70b47ba02442fcf822c0d2ec1c9db106d"
+  },
+  "review_snapshot": "Author-neutral names and independent anonymous Git history; supplied functions and reported result bytes preserved."
 }

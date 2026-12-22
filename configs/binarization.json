@@ -1,7 +1,7 @@
 {
   "methods": {
-    "bert_head": "Zeyao punctuation-aware headed binarization; collapse_unary_chains=False",
-    "corenlp_head": "Native CoreNLP syntactic head finder plus native TreeBinarizer inside factoring; no Zeyao pass",
+    "bert_head": "Punctuation-aware headed binarization; collapse_unary_chains=False",
+    "corenlp_head": "Native CoreNLP syntactic head finder plus native TreeBinarizer inside factoring; no punctuation-grouping pass",
     "right_branching": "NLTK factor=right; no head or punctuation processing"
   },
   "spmrl_languages": [

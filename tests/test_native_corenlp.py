@@ -23,7 +23,7 @@ class NativeTests(unittest.TestCase):
         self.assertEqual(aware.children[0].children[0].leaves(),(1,2,3,4,5,6))
         self.assertEqual(nary(binary).record(),original.record())
         self.assertEqual(b.metadata['binarizer'],'edu.stanford.nlp.parser.lexparser.TreeBinarizer')
-        self.assertFalse(b.metadata['Zeyao_used'])
+        self.assertFalse(b.metadata['punctuation_grouping_used'])
     def test_chinese_unicode_and_repeated_unary_nodes(self):
         original=Tree('TOP',[Tree('IP',[Tree('NP-SBJ',[Tree('NP',[Tree('NP',[Tree('NN',[1])])])]),Tree('VP',[Tree('VV',[2])]),Tree('PU',[3])])]);words=['人','来','。'];b=NativeBinarizer(Path(os.environ['CORENLP_JAR']),'ctb')
         try:binary=b.transform(original,words)

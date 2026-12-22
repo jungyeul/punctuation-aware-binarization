@@ -5,7 +5,7 @@ from nltk import Tree as NTree
 from nltk.tree.transforms import chomsky_normal_form
 from .io import records,sha
 from .trees import Tree,nary,AUX
-from .zeyao import (process_punctuation,processing_punctuation_v2,binarize_tree_head_driven,LEFT_PUNCT_EN,RIGHT_PUNCT_EN,PAIR_MAP_EN)
+from .punctuation import (process_punctuation,processing_punctuation_v2,binarize_tree_head_driven,LEFT_PUNCT_EN,RIGHT_PUNCT_EN,PAIR_MAP_EN)
 
 
 def encode(original,words):
@@ -79,7 +79,7 @@ def prepare(source,output,language,method,checkpoint=None,device='cpu',memory_gi
     source,output=Path(source),Path(output)
     if output.exists():raise ValueError('Choose a new target directory')
     output.parent.mkdir(parents=True,exist_ok=True)
-    info=dict(language=language,method=method,unary_policy='Preserve every original unary node',punctuation='Zeyao processing before head-outward binarization' if method=='bert-head' else 'No punctuation preprocessing',source_sha256={s:sha(source/(s+('.binary.jsonl' if (source/(s+'.binary.jsonl')).exists() else '.trees.jsonl'))) for s in ('train','dev','test')})
+    info=dict(language=language,method=method,unary_policy='Preserve every original unary node',punctuation='Punctuation processing before head-outward binarization' if method=='bert-head' else 'No punctuation preprocessing',source_sha256={s:sha(source/(s+('.binary.jsonl' if (source/(s+'.binary.jsonl')).exists() else '.trees.jsonl'))) for s in ('train','dev','test')})
     with tempfile.TemporaryDirectory(prefix='.targets-',dir=output.parent) as temp:
         staging=Path(temp)/'data';staging.mkdir()
         predictor=None
@@ -93,7 +93,7 @@ def prepare(source,output,language,method,checkpoint=None,device='cpu',memory_gi
                         for node in t.subtrees():
                             if len(node)>1 and isinstance(node[0],NTree):f.write(json.dumps(dict(parent=clean(node,known),children=[clean(c,known) for c in node]))+'\n')
             predictor=Predictor(checkpoint,device,memory_gib);predictor.precompute([structures],batch_size=32)
-            info.update(checkpoint_sha256=sha(checkpoint),zeyao_source_sha256=sha(Path(__file__).with_name('zeyao.py')),punctuation_inventory='Supplied French/English/Chinese tables; EN+Unicode P-category extension for other SPMRL languages')
+            info.update(checkpoint_sha256=sha(checkpoint),punctuation_source_sha256=sha(Path(__file__).with_name('punctuation.py')),punctuation_inventory='Supplied French/English/Chinese tables; EN+Unicode P-category extension for other SPMRL languages')
         counts={}
         for split in ('train','dev','test'):
             count=tokens=0

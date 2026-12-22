@@ -12,7 +12,7 @@ class NativeBinarizer:
         subprocess.run(['javac','-cp',str(self.jar),'-d',self.temp.name,str(self.source)],check=True,capture_output=True,text=True)
         language={'ptb':'english','ctb':'chinese'}.get(language,language)
         self.process=subprocess.Popen(['java','-Xmx2g','-cp',self.temp.name+':'+str(self.jar),'NativeCoreNLPBinary',language],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,encoding='utf-8',bufsize=1)
-        self.metadata=dict(binarizer='edu.stanford.nlp.parser.lexparser.TreeBinarizer',head_finder='edu.stanford.nlp.trees.'+('CollinsHeadFinder' if language=='english' else 'international.pennchinese.ChineseHeadFinder'),CoreNLP_version='4.6.0',jar_sha256=sha(self.jar),adapter_sha256=sha(self.source),constructor_options=OPTIONS,punctuation_preprocessing=False,Zeyao_used=False,auxiliary_label_serialization='@BIN@ plus original parent category; native binary structure unchanged')
+        self.metadata=dict(binarizer='edu.stanford.nlp.parser.lexparser.TreeBinarizer',head_finder='edu.stanford.nlp.trees.'+('CollinsHeadFinder' if language=='english' else 'international.pennchinese.ChineseHeadFinder'),CoreNLP_version='4.6.0',jar_sha256=sha(self.jar),adapter_sha256=sha(self.source),constructor_options=OPTIONS,punctuation_preprocessing=False,punctuation_grouping_used=False,auxiliary_label_serialization='@BIN@ plus original parent category; native binary structure unchanged')
     def transform(self,tree,words):
         self.process.stdin.write(brackets(tree,words)+'\n');self.process.stdin.flush();line=self.process.stdout.readline()
         if not line:raise ValueError('Native CoreNLP failed: '+self.process.stderr.read())

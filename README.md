@@ -1,12 +1,14 @@
 # Punctuation-aware binarization
 
+Anonymous reproduction materials for peer review.
+
 Reproduction code for three reversible constituency target constructions and
 the current test results on PTB, CTB, and eight SPMRL languages.
 
 | Resources | Target constructions |
 | --- | --- |
-| PTB and CTB | BERT-head + Zeyao punctuation-aware; native CoreNLP binary; NLTK right-branching |
-| Basque, French, German, Hebrew, Hungarian, Korean, Polish, Swedish | BERT-head + Zeyao punctuation-aware; NLTK right-branching |
+| PTB and CTB | BERT-head + punctuation-aware; native CoreNLP binary; NLTK right-branching |
+| Basque, French, German, Hebrew, Hungarian, Korean, Polish, Swedish | BERT-head + punctuation-aware; NLTK right-branching |
 
 This repository contains binarization and head-learning preparation code,
 portable method settings, tests, and aggregate results. Parser implementations,
@@ -17,12 +19,12 @@ are stored separately and are not included here.
 
 - **BERT-head + punctuation-aware:** learn the head-child position from aligned
   constituency/dependency training annotations. Predict from the parent and
-  ordered child categories using BERT + MLP. Apply Zeyao's punctuation grouping
-  before Zeyao's head-driven binary construction. The supplied functions in
-  `binarization/zeyao.py` are retained unchanged; unary collapse is disabled.
+  ordered child categories using BERT + MLP. Apply punctuation grouping
+  before head-driven binary construction. The supplied functions in
+  `binarization/punctuation.py` are retained unchanged; unary collapse is disabled.
 - **Native CoreNLP binary:** PTB uses `CollinsHeadFinder`; CTB uses
   `ChineseHeadFinder`. Both use CoreNLP 4.6.0's native `TreeBinarizer` with
-  `insideFactor=true` and `markovFactor=false`. There is no Zeyao pass. The
+  `insideFactor=true` and `markovFactor=false`. This control applies no punctuation-grouping pass. The
   constructor options and exact jar hash are pinned in `configs/binarization.json`.
 - **Right-branching:** NLTK 3.9.2, `factor='right'`, no head classifier and no
   punctuation grouping. Directions in the serialized binary targets are right.
@@ -151,8 +153,7 @@ structural-error summaries are included as results. They contain no individual
 prediction trees. No parser training, decoding, or model-loading entry point is
 included in this repository.
 
-`PROVENANCE.json` identifies the unchanged supplied functions, the source
-revision of the extracted preparation code, and result-file checksums. This
-extraction changes module boundaries; its tree constructions remain the ones
-used for the reported experiments. The old full experiment source is preserved
-separately rather than deleted or relabeled.
+`PROVENANCE.json` records content checksums for the unchanged supplied functions
+and result files. This review snapshot uses neutral module names and an
+independent Git history; its tree constructions remain those used for the
+reported experiments. `MANIFEST.sha256` records the review files.

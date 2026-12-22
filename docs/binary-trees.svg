@@ -8,7 +8,6 @@
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
     <dc:title>Punctuation-aware, native CoreNLP, and right-branching binarization</dc:title>
-    <dc:date>2026-12-02T19:58:16.190087</dc:date>
     <dc:description>A constructed sentence, with fixed illustrative heads. Native CoreNLP and right branching coincide in this example. Auxiliary labels are shortened from @BIN@X to @X.</dc:description>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
