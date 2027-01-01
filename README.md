@@ -1,6 +1,7 @@
 # Punctuation-aware binarization
 
-Anonymous reproduction materials for peer review.
+Materials accompanying *Better Heads Do Not Guarantee Better Binarized
+Constituency Parsing*.
 
 Reproduction code for three reversible constituency target constructions and
 the current test results on PTB, CTB, and eight SPMRL languages.
@@ -64,6 +65,9 @@ declared training file is used without changing the split.
 Imported JSONL records contain `sent_id`, `words`, `pos`, and `tree`. A tree
 node has `label`, `children`, `artificial`, and optional `reduce_direction`.
 Terminals are indexed from one; a POS preterminal has one integer child.
+The imported `pos` values are reference preterminal labels for target
+preparation. Parser training and decoding use the separately supplied, shared
+Stanza predicted-POS inputs described below.
 The `@BIN@` prefix is reserved for artificial nodes, which also have an explicit
 flag. Labels, literal plus signs, repeated unary nodes, sentence order, token
 order, sentence IDs, and split membership are preserved. Every generated target
@@ -142,6 +146,9 @@ See [the result summary](results/README.md), machine-readable
 [test scores](results/seed-1111-test.json), and the two LaTeX result tables.
 These are the completed seed-1111, ten-epoch comparison using shared frozen
 Stanza predicted-POS inputs. Predictions are debinarized before scoring.
+The reported greedy binary bottom-up parsers use multilingual BERT, a one-layer
+BiLSTM, and an MLP action scorer, with no explicit lexical-head features.
+Checkpoints are selected by lowest development action negative log-likelihood.
 EVALB excludes punctuation; native jp-evalb retains it. CTB uses
 `COLLINS_ch.prm`; SPMRL uses documented punctuation-excluding per-language
 parameters and restored terminal deletion, rather than the unmodified
@@ -153,7 +160,13 @@ structural-error summaries are included as results. They contain no individual
 prediction trees. No parser training, decoding, or model-loading entry point is
 included in this repository.
 
+The combined dependency-supervised, punctuation-aware configuration does not
+lead on any of the ten treebanks. This is a result for the complete target
+construction under the reported parser and budget; it does not isolate a
+causal effect of punctuation grouping or establish an intrinsic head ranking.
+
 `PROVENANCE.json` records content checksums for the unchanged supplied functions
-and result files. This review snapshot uses neutral module names and an
-independent Git history; its tree constructions remain those used for the
-reported experiments. `MANIFEST.sha256` records the review files.
+and result files. Source files use neutral module names; the GitHub account
+and commit history identify the repository owner. Reviewers should use the
+anonymous link supplied in the manuscript. `MANIFEST.sha256` records the
+distributed files.

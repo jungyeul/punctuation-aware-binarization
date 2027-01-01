@@ -30,8 +30,9 @@ Right-branching & 90.97 & 90.64 & 88.59 & 87.04 & 89.51 & 90.62 & 92.74 & 93.06 
 \bottomrule
 \end{tabular}%
 }
-\caption{Labeled constituency test $F_1$ (\%) on SPMRL using the full
-training sets, evaluated with \texttt{EVALB\_SPMRL} (\textsc{Eb})
+\caption{Labeled constituency test $F_1$ (\%) on SPMRL using each resource's
+largest available training partition, including the provided 5k partitions
+for Hebrew and Swedish, evaluated with \texttt{EVALB\_SPMRL} (\textsc{Eb})
 with language-specific punctuation-exclusion parameters, and native
 \texttt{jp-evalb} (\textsc{jp-eb}).
 All models use shared predicted POS inputs, seed 1111, and 10 training epochs.
